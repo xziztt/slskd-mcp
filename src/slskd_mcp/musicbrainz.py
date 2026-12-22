@@ -15,7 +15,7 @@ from typing import Any
 import httpx
 from rapidfuzz import fuzz
 
-from .text import EDIT_WORDS, has_variant_marker, norm, variant_markers
+from .text import EDIT_WORDS, has_variant_marker, norm, same_artist, variant_markers
 
 MB = "https://musicbrainz.org/ws/2"
 
@@ -41,6 +41,10 @@ class Release:
     year: int | None
     disambiguation: str = ""
     tracks: list[Track] = field(default_factory=list)
+    # Other names the artist/title go by (MusicBrainz aliases, romanisations, the
+    # user's own spelling). Files on Soulseek often use one of these.
+    artist_aliases: list[str] = field(default_factory=list)
+    title_aliases: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -64,9 +68,18 @@ class TrackTarget:
     recording_mbid: str | None = None
     album: str | None = None
     version: str = ""  # e.g. "radio edit"; empty for the standard version
+    artist_aliases: list[str] = field(default_factory=list)
+    title_aliases: list[str] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         return asdict(self)
+
+
+@dataclass
+class Artist:
+    mbid: str
+    name: str
+    aliases: list[str]
 
 
 def _lucene(s: str) -> str:
@@ -77,6 +90,16 @@ def _credit(ac: list[dict] | None) -> str:
     if not ac:
         return ""
     return "".join(c.get("name", "") + c.get("joinphrase", "") for c in ac)
+
+
+def _aliases(canonical: str, names) -> list[str]:
+    """Distinct alternative names, excluding the canonical one."""
+    seen, out = {norm(canonical)}, []
+    for n in names:
+        if n and norm(n) not in seen:
+            seen.add(norm(n))
+            out.append(n)
+    return out
 
 
 def _year(date: str | None) -> int | None:
@@ -138,14 +161,44 @@ class MusicBrainz:
 
     # ---------------- albums ----------------
 
+    async def find_artist(self, name: str) -> Artist | None:
+        """Artist by name OR alias: '17歳とベルリンの壁' is found as 'Seventeen Years Old and
+        Berlin Wall'. Searching releases by artist id then works whatever the credit says."""
+        q = f'artist:"{_lucene(name)}" OR alias:"{_lucene(name)}"'
+        data = await self._get("/artist", query=q, limit=5)
+        for a in data.get("artists", []):
+            names = [a.get("name", ""), a.get("sort-name", "")] + [x.get("name", "") for x in a.get("aliases") or []]
+            names = [n for n in dict.fromkeys(names) if norm(n)]
+            if any(fuzz.ratio(norm(n), norm(name)) >= 90 or same_artist(n, name) for n in names):
+                return Artist(mbid=a["id"], name=a.get("name", name), aliases=names)
+        return None
+
     async def resolve_album(self, artist: str, album: str, *, year: int | None = None,
-                            edition: str | None = None) -> dict:
-        q = f'releasegroup:"{_lucene(album)}" AND artist:"{_lucene(artist)}"'
-        data = await self._get("/release-group", query=q, limit=15)
+                            edition: str | None = None, aliases: list[str] | None = None) -> dict:
+        titles = [album] + [t for t in (aliases or []) if t and t != album]
+        art = await self.find_artist(artist)
+        groups = []
+        for title in titles:
+            if art:
+                q = f'releasegroup:"{_lucene(title)}" AND arid:{art.mbid}'
+            else:
+                q = f'releasegroup:"{_lucene(title)}" AND artist:"{_lucene(artist)}"'
+            data = await self._get("/release-group", query=q, limit=15)
+            groups = self._score_groups(data, artist, title, year, art)
+            if groups:
+                break
+        if not groups:
+            return {"status": "not_found", "query": {"artist": artist, "album": album, "year": year}}
+        return await self._finish_album(groups, year, edition, artist, album, titles, art)
+
+    def _score_groups(self, data, artist, album, year, art) -> list[dict]:
         groups = []
         for g in data.get("release-groups", []):
             a = _credit(g.get("artist-credit"))
-            a_score = max(fuzz.ratio(norm(a), norm(artist)), fuzz.token_set_ratio(norm(a), norm(artist)))
+            if art:
+                a_score = 100.0  # matched by artist id
+            else:
+                a_score = max(fuzz.ratio(norm(a), norm(artist)), fuzz.token_set_ratio(norm(a), norm(artist)))
             t_score = fuzz.ratio(norm(g.get("title", "")), norm(album))
             if a_score < 85 or t_score < 80:
                 continue
@@ -159,8 +212,9 @@ class MusicBrainz:
                 "_score": t_score + a_score / 10 + (5 if g.get("primary-type") == "Album" else 0)
                 - (10 * len(g.get("secondary-types", []))),
             })
-        if not groups:
-            return {"status": "not_found", "query": {"artist": artist, "album": album, "year": year}}
+        return groups
+
+    async def _finish_album(self, groups, year, edition, artist, album, titles, art) -> dict:
         groups.sort(key=lambda g: g["_score"], reverse=True)
         best = groups[0]
         # Ambiguous: another group scores about the same (e.g. two albums with one name,
@@ -177,6 +231,8 @@ class MusicBrainz:
         if release is None:
             return {"status": "not_found", "reason": "release group has no usable releases",
                     "release_group_mbid": best["release_group_mbid"]}
+        release.artist_aliases = _aliases(release.artist, [artist] + (art.aliases if art else []))
+        release.title_aliases = _aliases(release.title, titles)
         return {"status": "resolved", "release": release}
 
     async def release_by_mbid(self, mbid: str) -> Release:
@@ -248,39 +304,49 @@ class MusicBrainz:
     # ---------------- tracks ----------------
 
     async def resolve_track(self, artist: str, title: str, *, album: str | None = None,
-                            allow_variants: bool = False) -> dict:
+                            allow_variants: bool = False, aliases: list[str] | None = None) -> dict:
+        titles = [title] + [t for t in (aliases or []) if t and t != title]
+
+        def title_score(t: str) -> float:
+            return max(fuzz.ratio(norm(t), norm(x)) for x in titles)
+
         if album:
             res = await self.resolve_album(artist, album)
             if res["status"] == "resolved":
                 rel: Release = res["release"]
-                best = max(rel.tracks, key=lambda t: fuzz.ratio(norm(t.title), norm(title)),
-                           default=None)
-                if best and fuzz.ratio(norm(best.title), norm(title)) >= 85:
+                best = max(rel.tracks, key=lambda t: title_score(t.title), default=None)
+                if best and title_score(best.title) >= 85:
                     return {"status": "resolved", "track": TrackTarget(
                         artist=rel.artist, title=best.title, length_s=best.length_s,
-                        album=rel.title)}
+                        album=rel.title, artist_aliases=rel.artist_aliases,
+                        title_aliases=_aliases(best.title, titles))}
             # Fall through to a recording search if the album lookup did not pin it.
 
-        q = f'recording:"{_lucene(title)}" AND artist:"{_lucene(artist)}"'
-        # Live recordings can swamp the first page for popular songs. MusicBrainz's
-        # search returns 503 for any NOT clause, so page through and filter locally.
+        art = await self.find_artist(artist)
         recordings: list[dict] = []
-        for offset in (0, 100, 200):
-            try:
-                data = await self._get("/recording", query=q, limit=100, offset=offset)
-            except MusicBrainzUnavailable:
-                if not recordings:
-                    raise
-                break  # later pages are a nicety; work with what we have
-            recordings.extend(data.get("recordings", []))
-            if len(recordings) >= int(data.get("count") or 0):
+        for t in titles:
+            who = f"arid:{art.mbid}" if art else f'artist:"{_lucene(artist)}"'
+            q = f'recording:"{_lucene(t)}" AND {who}'
+            # Live recordings can swamp the first page for popular songs. MusicBrainz's
+            # search returns 503 for any NOT clause, so page through and filter locally.
+            for offset in (0, 100, 200):
+                try:
+                    data = await self._get("/recording", query=q, limit=100, offset=offset)
+                except MusicBrainzUnavailable:
+                    if not recordings:
+                        raise
+                    break  # later pages are a nicety; work with what we have
+                recordings.extend(data.get("recordings", []))
+                if offset + 100 >= int(data.get("count") or 0):
+                    break
+            if recordings:
                 break
         recs = []
         for rec in recordings:
             a = _credit(rec.get("artist-credit"))
-            if fuzz.token_set_ratio(norm(a), norm(artist)) < 85:
+            if not art and fuzz.token_set_ratio(norm(a), norm(artist)) < 85:
                 continue
-            if fuzz.ratio(norm(rec.get("title", "")), norm(title)) < 85:
+            if title_score(rec.get("title", "")) < 85:
                 continue
             dis = rec.get("disambiguation", "")
             if not allow_variants and has_variant_marker(f"{rec.get('title', '')} {dis}", title,
@@ -318,7 +384,9 @@ class MusicBrainz:
             return {"status": "resolved", "track": TrackTarget(
                 artist=canonical_artist, title=canonical_title, length_s=v.length_s,
                 recording_mbid=v.recording_mbids[0],
-                version="" if v.label == "standard" else v.label)}
+                version="" if v.label == "standard" else v.label,
+                artist_aliases=_aliases(canonical_artist, [artist] + (art.aliases if art else [])),
+                title_aliases=_aliases(canonical_title, titles))}
         return {"status": "ambiguous", "reason": "several versions of this song exist",
                 "artist": canonical_artist, "title": canonical_title,
                 "options": [asdict(v) for v in major[:6]]}

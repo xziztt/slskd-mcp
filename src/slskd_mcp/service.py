@@ -91,14 +91,15 @@ class Service:
     # ------------------------------------------------------------ resolve
     async def resolve(self, *, artist: str, album: str | None = None, track: str | None = None,
                       year: int | None = None, edition: str | None = None, mbid: str | None = None,
-                      include_variants: bool = False) -> dict:
+                      include_variants: bool = False, also_known_as: list[str] | None = None) -> dict:
         try:
             if track:
                 if mbid:
                     return {"status": "resolved", "kind": "track",
                             "track": await self.mb.track_by_recording(mbid)}
                 r = await self.mb.resolve_track(artist, track, album=album,
-                                                allow_variants=include_variants)
+                                                allow_variants=include_variants,
+                                                aliases=also_known_as)
                 return {**r, "kind": "track"}
             if not album and not mbid:
                 return {"status": "error", "error": "give an album or a track"}
@@ -107,7 +108,8 @@ class Service:
                 if rel is None:
                     return {"status": "not_found", "kind": "album", "mbid": mbid}
                 return {"status": "resolved", "kind": "album", "release": rel}
-            r = await self.mb.resolve_album(artist, album, year=year, edition=edition)
+            r = await self.mb.resolve_album(artist, album, year=year, edition=edition,
+                                            aliases=also_known_as)
             return {**r, "kind": "album"}
         except MusicBrainzUnavailable as e:
             return {"status": "musicbrainz_unavailable", "error": str(e)}
@@ -117,6 +119,7 @@ class Service:
                       year: int | None = None, edition: str | None = None, mbid: str | None = None,
                       auto: bool = True, allow_lossy: bool = False, allow_duplicate: bool = False,
                       include_variants: bool = False, skip_musicbrainz: bool = False,
+                      also_known_as: list[str] | None = None,
                       progress: Progress = _noop) -> dict:
         request = {k: v for k, v in dict(artist=artist, album=album, track=track, year=year,
                                          edition=edition, mbid=mbid).items() if v is not None}
@@ -128,7 +131,8 @@ class Service:
         target = None
         if not skip_musicbrainz:
             res = await self.resolve(artist=artist, album=album, track=track, year=year,
-                                     edition=edition, mbid=mbid, include_variants=include_variants)
+                                     edition=edition, mbid=mbid, include_variants=include_variants,
+                                     also_known_as=also_known_as)
             st = res["status"]
             if st == "ambiguous":
                 opts = res["options"]
@@ -150,31 +154,38 @@ class Service:
         else:
             if track:
                 target = TrackTarget(artist=artist, title=track, length_s=None, album=album)
+        if target is not None:
+            # The user's own spelling is what filenames most often use: always accept it.
+            target.artist_aliases = _with(target.artist, target.artist_aliases, [artist])
+            target.title_aliases = _with(target.title, target.title_aliases,
+                                         [track or album or ""] + list(also_known_as or []))
 
         # 2. Search slskd.
-        if isinstance(target, Release):
-            queries = [f"{target.artist} {target.title}"]
-            if len(norm(target.title)) >= 8:
+        # The user's spelling first (usually what filenames say), then MusicBrainz's.
+        wanted = track or album or ""
+        queries = [f"{artist} {wanted}"]
+        if isinstance(target, (Release, TrackTarget)):
+            queries.append(f"{target.artist} {target.title}")
+            for alias in target.title_aliases:
+                queries.append(f"{artist} {alias}")
+            if isinstance(target, Release) and len(norm(target.title)) >= 8:
                 queries.append(target.title)
-        elif isinstance(target, TrackTarget):
-            queries = [f"{target.artist} {target.title}"]
-        else:
-            queries = [f"{artist} {album}"]
+        queries = list(dict.fromkeys(search_text(q) for q in queries))[:3]
 
         responses: list[dict] = []
         cands: list[Candidate] = []
         for i, q in enumerate(queries):
-            await progress(0.15 + 0.35 * i, f"searching Soulseek: {search_text(q)}")
+            await progress(0.15 + 0.25 * i, f"searching Soulseek: {q}")
             try:
                 responses = _merge(responses, await self.slskd.search(
-                    search_text(q), timeout_ms=self.s.search_timeout_ms,
+                    q, timeout_ms=self.s.search_timeout_ms,
                     response_limit=self.s.search_response_limit,
                     file_limit=self.s.search_file_limit))
             except SlskdError as e:
                 return {"status": "error", "reason": "slskd_unavailable", "message": str(e),
                         "next": "slskd is unreachable: check that its host is up and that "
                                 "SLSKD_URL is correct, then retry."}
-            await progress(0.5 + 0.35 * i, "scoring results")
+            await progress(0.3 + 0.25 * i, "scoring results")
             cands = self._score(responses, target, artist, album, track, prefs)
             if any(is_auto_ok(c) for c in cands):
                 break  # a second, broader search is only for when the first finds nothing good
@@ -201,10 +212,7 @@ class Service:
         # 4. Already in the library? Always ask, showing both sides.
         if not allow_duplicate:
             await self.library.refresh()
-            have = (self.library.find_track(target.artist, target.title, target.version)
-                    if isinstance(target, TrackTarget) else
-                    self.library.find_album(target.artist, target.title) if isinstance(target, Release)
-                    else self.library.find_album(artist, album or ""))
+            have = self._in_library(target, artist, album)
             if have:
                 self.store.update_job(job_id, status="needs_decision", reason="already_in_library")
                 return {**base, "status": "needs_decision", "reason": "already_in_library",
@@ -233,6 +241,18 @@ class Service:
                 "options": options,
                 "next": "Show the user the options (summary + issues) and ask. Then call "
                         "download(candidate_id), or cancel_job(job_id)."}
+
+    def _in_library(self, target, artist, album) -> list[dict]:
+        if target is None:
+            return self.library.find_album(artist, album or "")
+        found: dict[str, dict] = {}
+        for a in [target.artist] + target.artist_aliases:
+            for t in [target.title] + target.title_aliases:
+                hits = (self.library.find_track(a, t, target.version)
+                        if isinstance(target, TrackTarget) else self.library.find_album(a, t))
+                for h in hits:
+                    found.setdefault(h.get("path") or h.get("directory"), h)
+        return list(found.values())
 
     def _score(self, responses, target, artist, album, track, prefs) -> list[Candidate]:
         req = " ".join(x for x in (artist, album or "", track or "") if x)
@@ -442,6 +462,15 @@ class Service:
         self._audit("completed", job=job["id"], candidate=cand["id"], status=status)
         if self.library.available:
             asyncio.create_task(self.library.refresh(force=True))
+
+
+def _with(canonical: str, existing: list[str], extra: list[str]) -> list[str]:
+    seen, out = {norm(canonical)}, []
+    for n in list(existing) + list(extra):
+        if n and norm(n) and norm(n) not in seen:
+            seen.add(norm(n))
+            out.append(n)
+    return out
 
 
 def _merge(a: list[dict], b: list[dict]) -> list[dict]:

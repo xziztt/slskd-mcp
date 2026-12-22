@@ -63,6 +63,9 @@ def build(service: Service) -> MCPServer:
                                                 "versions")] = False,
         skip_musicbrainz: Annotated[bool, Field(description="Match by names only, for releases "
                                                 "missing from MusicBrainz. Never auto-downloads.")] = False,
+        also_known_as: Annotated[list[str] | None, Field(description="Other spellings of the "
+                                 "album/track title, e.g. the original-script title ('プリズム') "
+                                 "alongside the romanised one ('Prism')")] = None,
     ) -> dict[str, Any]:
         """Find and download exactly the requested album or track.
 
@@ -77,13 +80,14 @@ def build(service: Service) -> MCPServer:
             artist=artist, album=album, track=track, year=year, edition=edition, mbid=mbid,
             allow_lossy=allow_lossy, allow_duplicate=allow_duplicate,
             include_variants=include_variants, skip_musicbrainz=skip_musicbrainz,
-            progress=progress)
+            also_known_as=also_known_as, progress=progress)
 
     @mcp.tool(annotations=READ)
     async def find_candidates(
         artist: str, ctx: Context, album: str | None = None, track: str | None = None,
         year: int | None = None, edition: str | None = None, mbid: str | None = None,
         include_variants: bool = False, skip_musicbrainz: bool = False,
+        also_known_as: list[str] | None = None,
     ) -> dict[str, Any]:
         """Like acquire, but never downloads: returns ranked candidates (each with a
         candidate_id usable with `download`)."""
@@ -94,7 +98,7 @@ def build(service: Service) -> MCPServer:
         return await service.acquire(
             artist=artist, album=album, track=track, year=year, edition=edition, mbid=mbid,
             auto=False, allow_duplicate=True, include_variants=include_variants,
-            skip_musicbrainz=skip_musicbrainz, progress=progress)
+            skip_musicbrainz=skip_musicbrainz, also_known_as=also_known_as, progress=progress)
 
     @mcp.tool(annotations=READ)
     async def resolve_release(

@@ -98,13 +98,31 @@ def _peer(r: dict) -> tuple[bool, int, int]:
     return bool(r.get("hasFreeUploadSlot")), int(r.get("queueLength") or 0), int(r.get("uploadSpeed") or 0)
 
 
-def _title_score(title: str, basename: str, artist: str | None, album: str | None) -> float:
-    t = norm(title)
-    stem = track_stem(basename, artist, album)
-    bare = track_stem(basename, artist, album, drop_brackets=True)  # versions judged separately
+def _title_score(title: str | list[str], basename: str, artist: str | list[str] | None,
+                 album: str | list[str] | None) -> float:
+    """Best similarity between any accepted title and the filename, trying each known
+    artist/album name when peeling 'Artist - ' prefixes."""
+    titles = [title] if isinstance(title, str) else title
+    artists = [artist] if isinstance(artist, str) or artist is None else artist
+    albums = [album] if isinstance(album, str) or album is None else album
     raw = norm(basename.rsplit(".", 1)[0])
-    return max(fuzz.ratio(t, stem), fuzz.ratio(t, strip_feat(stem)), fuzz.ratio(t, bare),
-               fuzz.ratio(t, raw))
+    best = 0.0
+    for ar in artists:
+        for al in albums:
+            stem = track_stem(basename, ar, al)
+            bare = track_stem(basename, ar, al, drop_brackets=True)  # versions judged separately
+            for t in titles:
+                tn = norm(t)
+                best = max(best, fuzz.ratio(tn, stem), fuzz.ratio(tn, strip_feat(stem)),
+                           fuzz.ratio(tn, bare), fuzz.ratio(tn, raw))
+    return best
+
+
+def _artist_in_path(artist: str, path_n: str) -> bool:
+    want = artist_tokens(artist)
+    return (fuzz.partial_ratio(norm(artist), path_n) >= 90
+            or fuzz.partial_ratio(strip_feat(artist), path_n) >= 90
+            or (bool(want) and want <= set(path_n.split())))
 
 
 def _excluded(text: str, request: str, prefs: Prefs) -> list[str]:
@@ -154,10 +172,12 @@ def album_candidates(responses: list[dict], release: Release, prefs: Prefs,
 def _score_album_folder(user, directory, files, release: Release, prefs: Prefs, request_text,
                         peer) -> Candidate | None:
     tol = prefs.duration_tolerance_s
+    artists = [release.artist] + list(release.artist_aliases)
+    albums = [release.title] + list(release.title_aliases)
     pairs = []
     for ti, t in enumerate(release.tracks):
         for fi, f in enumerate(files):
-            s = _title_score(t.title, f["_base"], release.artist, release.title)
+            s = _title_score(t.title, f["_base"], artists, albums)
             if s < 60:
                 continue
             fl = f.get("length")
@@ -240,9 +260,8 @@ def track_candidates(responses: list[dict], target: TrackTarget, prefs: Prefs,
                      request_text: str = "") -> list[Candidate]:
     request_text = request_text or f"{target.artist} {target.title}"
     tol = prefs.duration_tolerance_s
-    artist_n = norm(target.artist)
-    artist_core = strip_feat(target.artist)
-    want_tokens = artist_tokens(target.artist)
+    artists = [target.artist] + list(target.artist_aliases)
+    titles = [target.title] + list(target.title_aliases)
     out: list[Candidate] = []
     for r in responses:
         user = r.get("username", "")
@@ -253,13 +272,11 @@ def track_candidates(responses: list[dict], target: TrackTarget, prefs: Prefs,
                 continue
             parts = _split(fn)
             base = parts[-1]
-            s = _title_score(target.title, base, target.artist, target.album)
+            s = _title_score(titles, base, artists, target.album)
             if s < 70:
                 continue
             path_n = norm(" ".join(parts))
-            artist_ok = (fuzz.partial_ratio(artist_n, path_n) >= 90
-                         or fuzz.partial_ratio(artist_core, path_n) >= 90
-                         or (bool(want_tokens) and want_tokens <= set(path_n.split())))
+            artist_ok = any(_artist_in_path(a, path_n) for a in artists)
             issues = []
             if s < prefs.min_title_score:
                 issues.append(f"weak title match ({s:.0f})")
