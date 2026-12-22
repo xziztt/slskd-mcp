@@ -138,3 +138,7 @@ Local stdio (any harness): command `slskd-mcp --stdio` with the environment vari
 - slskd saves multi-disc folders as separate `CD1/`, `CD2/` directories (slskd behaviour).
 - MusicBrainz sometimes rate-limits all anonymous clients. The server retries with backoff and
   then reports `musicbrainz_unavailable`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
