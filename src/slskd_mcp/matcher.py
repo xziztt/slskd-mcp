@@ -271,6 +271,10 @@ def track_candidates(responses: list[dict], target: TrackTarget, prefs: Prefs,
                     issues.append(f"duration {fl}s vs {target.length_s:.0f}s")
             elif target.length_s:
                 issues.append("duration unknown")
+            else:
+                # No reference duration (not verified against MusicBrainz): never strong,
+                # so it can never be auto-downloaded.
+                issues.append("not verified against MusicBrainz (no reference duration)")
             excl = _excluded(base + " " + (parts[-2] if len(parts) > 1 else ""), request_text, prefs)
             if excl:
                 issues.append("variant markers: " + ", ".join(excl))

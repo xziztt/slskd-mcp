@@ -177,6 +177,15 @@ async def test_slskd_down_is_not_a_stall(tmp_path):
     assert job["status"] == "downloading" and "slskd_down" in job["state"]
 
 
+async def test_skip_musicbrainz_never_auto_downloads(tmp_path):
+    resp = json.loads((FX / "nirvana_slts.json").read_text())["responses"]
+    svc, slskd = make(tmp_path, resp, {})
+    out = await svc.acquire(artist="Nirvana", track="Smells Like Teen Spirit", skip_musicbrainz=True)
+    assert out["status"] == "needs_decision"
+    assert not slskd.enqueued
+    assert all(not o["strong"] for o in out["options"])
+
+
 def test_prefs_validation(tmp_path):
     svc, _ = make(tmp_path, [], {})
     assert svc.set_prefs({"excluded_keywords": "8-bit, lullaby"})["excluded_keywords"] == ["8-bit", "lullaby"]
