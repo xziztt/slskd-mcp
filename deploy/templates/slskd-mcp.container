@@ -13,8 +13,9 @@ User=${HOST_UID}:${HOST_GID}
 EnvironmentFile=${ENV_FILE}
 Environment=SLSKD_URL=${SLSKD_URL}
 PublishPort=${PUBLISH_ADDR}:${PUBLISH_PORT}:8090
-# Read-only: slskd does the downloading; this server only reads the results.
-Volume=${MUSIC_DIR_HOST}:/music:ro
+# ro: the server only reads the results. rw: needed for the optional `organize`
+# preference, which moves each finished download into Artist/Album (Year)/.
+Volume=${MUSIC_DIR_HOST}:/music:${MUSIC_MOUNT_MODE}
 Volume=${DATA_DIR_HOST}:/data
 PodmanArgs=--memory=512m
 

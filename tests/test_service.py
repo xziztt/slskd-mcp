@@ -191,3 +191,31 @@ def test_prefs_validation(tmp_path):
     assert svc.set_prefs({"excluded_keywords": "8-bit, lullaby"})["excluded_keywords"] == ["8-bit", "lullaby"]
     with pytest.raises(ValueError):
         svc.set_prefs({"nope": 1})
+
+
+async def test_completed_download_is_verified_and_organized(tmp_path):
+    from tests.test_organize import tagged_mp3
+    music = tmp_path / "music"
+    remote = "share\\Some User Stuff\\[FLAC 24]\\02 - Prism.mp3"
+    resp = [{"username": "peer", "hasFreeUploadSlot": True, "queueLength": 0, "uploadSpeed": 1,
+             "files": [{"filename": remote, "size": 1000, "length": 263, "bitRate": 320}]}]
+    target = TrackTarget(artist="17歳とベルリンの壁", title="プリズム", length_s=None,
+                         artist_aliases=["Seventeen Years Old and Berlin Wall"], title_aliases=["Prism"])
+    s = Settings(slskd_url="http://x", slskd_api_key="k", music_dir=music, data_dir=tmp_path / "d",
+                 mcp_token="t")
+    slskd = FakeSlskd(resp)
+    svc = Service(s, slskd=slskd, mb=FakeMB({"status": "resolved", "track": target}))
+    svc.set_prefs({"organize": True})
+    out = await svc.acquire(artist="Seventeen Years Old and Berlin Wall", track="Prism", allow_duplicate=True)
+    assert out["status"] == "needs_decision"          # no reference duration -> asks
+    await svc.download(out["options"][0]["id"])
+    # slskd "downloads" it into <music>/<uploader's folder>/<file>
+    tagged_mp3(music / "[FLAC 24]" / "02 - Prism.mp3", albumartist="Seventeen Years Old And Berlin Wall",
+               album="Reflect", date="2017-04-05")
+    for t in slskd.transfers["peer"]:
+        t["state"], t["bytesTransferred"] = SUCCEEDED, 1000
+    await svc._tick(svc.store.get_job(out["job_id"]))
+    job = svc.store.get_job(out["job_id"])
+    dest = music / "Seventeen Years Old And Berlin Wall" / "Reflect (2017)" / "02 - Prism.mp3"
+    assert dest.exists() and not (music / "[FLAC 24]").exists()
+    assert job["result"]["organize"]["organized"] and job["result"]["location"] == [str(dest.parent)]

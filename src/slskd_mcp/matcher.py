@@ -29,6 +29,10 @@ class Prefs:
     # Vinyl rips report high bit depth/sample rate but are needle-drops, not the
     # studio master: rank them below digital sources with the same match quality.
     prefer_digital: bool = True
+    # Move finished downloads into folder_template under the music dir (needs it
+    # mounted read-write). Placeholders: {artist} {album} {year}, from the files' tags.
+    organize: bool = False
+    folder_template: str = "{artist}/{album} ({year})"
 
     @classmethod
     def from_dict(cls, d: dict | None) -> "Prefs":

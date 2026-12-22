@@ -91,4 +91,5 @@ def verify(music_dir: Path | None, files: list[dict], tolerance_s: float, kind: 
                 warnings.append(f"{missing_no} track(s) have no track number")
     folders = sorted({os.path.dirname(x["path"]) for x in found})
     return {"verified": not problems, "problems": problems, "tag_warnings": warnings,
-            "location": folders, "files_checked": len(found), "files_expected": len(files)}
+            "location": folders, "files_checked": len(found), "files_expected": len(files),
+            "files": [x["path"] for x in found]}

@@ -153,13 +153,18 @@ def build(service: Service) -> MCPServer:
         max_options: Annotated[int | None, Field(ge=1, le=20)] = None,
         prefer_digital: Annotated[bool | None, Field(description="Rank vinyl rips below "
                                   "digital sources")] = None,
+        organize: Annotated[bool | None, Field(description="Move finished downloads into "
+                            "folder_template (needs the music dir mounted read-write)")] = None,
+        folder_template: Annotated[str | None, Field(description="e.g. '{artist}/{album} ({year})'; "
+                                   "values come from the files' tags")] = None,
     ) -> dict[str, Any]:
         """Change matching preferences (only the fields given)."""
         changes = {k: v for k, v in dict(min_title_score=min_title_score,
                                          duration_tolerance_s=duration_tolerance_s,
                                          excluded_keywords=excluded_keywords,
                                          max_options=max_options,
-                                         prefer_digital=prefer_digital).items() if v is not None}
+                                         prefer_digital=prefer_digital, organize=organize,
+                                         folder_template=folder_template).items() if v is not None}
         return service.set_prefs(changes)
 
     @mcp.custom_route("/healthz", methods=["GET"])

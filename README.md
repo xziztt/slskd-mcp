@@ -23,8 +23,16 @@ Every "ask" is a plain tool result (`status: needs_decision`, `options`, `next`)
 doesn't use MCP elicitation, so this works in any harness.
 
 After a download completes, the server checks the files on disk: presence, durations, and tag
-consistency (split album artist, missing track numbers). It only reports problems and never
-modifies files.
+consistency (split album artist, missing track numbers). It reports problems and never modifies
+file contents or tags.
+
+**Optional: organise.** slskd saves each download under the uploader's folder name (e.g.
+`[FLAC 24]/`). With `set_preferences(organize=true)`, a verified download is moved into
+`folder_template` (default `{artist}/{album} ({year})`), using the values from the files' own tags
+and falling back to MusicBrainz. Files are renamed on the same filesystem; tags are never changed.
+Only the job's own files move, nothing is overwritten (a clash goes to `Album (Year) (2)`), and the
+old folder is removed only if it ends up empty. This needs `MUSIC_DIR` to be writable; on a
+read-only mount the step is skipped and reported.
 
 ## Tools
 

@@ -18,6 +18,7 @@ from .quality import TIER_LOSSLESS
 from .slskd_client import FAILED_STATES, SUCCEEDED, SlskdClient, SlskdError
 from .store import ACTIVE, OPEN, Store
 from .text import norm, search_text
+from .organize import organize
 from .verify import verify
 
 log = logging.getLogger(__name__)
@@ -26,7 +27,7 @@ Progress = Callable[[float, str], Awaitable[None]]
 
 PREF_KEYS = {
     "min_title_score": int, "duration_tolerance_s": float, "excluded_keywords": list,
-    "max_options": int, "prefer_digital": bool,
+    "max_options": int, "prefer_digital": bool, "organize": bool, "folder_template": str,
 }
 
 
@@ -80,6 +81,14 @@ class Service:
             if typ is list and isinstance(v, str):
                 v = [x.strip() for x in v.split(",") if x.strip()]
             current[k] = typ(v)
+            if k == "folder_template":
+                try:
+                    v.format(artist="a", album="b", year="2000")
+                except (KeyError, IndexError, ValueError) as e:
+                    raise ValueError(f"bad folder_template {v!r}: only {{artist}} {{album}} "
+                                     f"{{year}} are available ({e})") from None
+                if v.startswith("/") or ".." in v.split("/"):
+                    raise ValueError("folder_template must stay inside the music dir")
         self.store.set_kv("prefs", current)
         return current
 
@@ -455,8 +464,19 @@ class Service:
         prefs = self.prefs()
         result = await asyncio.to_thread(verify, self.s.music_dir, cand["files"],
                                          prefs.duration_tolerance_s, job["kind"])
+        if prefs.organize and result.get("verified"):
+            t = job.get("target") or {}
+            fallback = {"artist": t.get("artist", ""), "year": t.get("year"),
+                        "album": t.get("album") if "tracks" not in t else t.get("title")}
+            org = await asyncio.to_thread(organize, self.s.music_dir, result.get("files", []),
+                                          fallback, prefs.folder_template)
+            result["organize"] = org
+            if org.get("location"):
+                result["location"] = [org["location"]]
+            self._audit("organize", job=job["id"], **{k: org.get(k) for k in ("location", "moved", "errors")})
         status = "completed"
-        if result.get("verified") is False or result.get("tag_warnings"):
+        if result.get("verified") is False or result.get("tag_warnings") or \
+                (result.get("organize") and result["organize"].get("errors")):
             status = "completed_with_warnings"
         self.store.update_job(job["id"], status=status, result=result)
         self._audit("completed", job=job["id"], candidate=cand["id"], status=status)

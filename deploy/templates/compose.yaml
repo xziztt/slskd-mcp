@@ -12,6 +12,6 @@ services:
     ports:
       - "${PUBLISH_ADDR}:${PUBLISH_PORT}:8090"
     volumes:
-      - ${MUSIC_DIR_HOST}:/music:ro
+      - ${MUSIC_DIR_HOST}:/music:${MUSIC_MOUNT_MODE}
       - ${DATA_DIR_HOST}:/data
     mem_limit: 512m
