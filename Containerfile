@@ -1,6 +1,7 @@
-# Pin the base image by digest for reproducible builds, e.g.:
-#   podman pull docker.io/library/python:3.13-slim && podman image inspect ... --format '{{.Digest}}'
-FROM docker.io/library/python:3.13-slim
+# Pin the base image by digest for reproducible builds:
+#   podman build --build-arg BASE=docker.io/library/python@sha256:<digest> -t slskd-mcp .
+ARG BASE=docker.io/library/python:3.13-slim
+FROM ${BASE}
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
     HOST=0.0.0.0 PORT=8090 DATA_DIR=/data MUSIC_DIR=/music
