@@ -26,7 +26,8 @@ class Settings:
     mb_user_agent: str = "slskd-mcp/0.1.0"
     mb_url: str = "https://musicbrainz.org/ws/2"
     # Soulseek search
-    search_timeout_ms: int = 15000
+    search_timeout_ms: int = 15000     # slskd's inactivity timeout (restarts on each reply)
+    search_max_s: float = 60.0         # hard cap; the search is then stopped, keeping its results
     search_gap_s: float = 5.0          # minimum pause between searches (server penalises floods)
     search_response_limit: int = 200
     search_file_limit: int = 10000
@@ -56,6 +57,7 @@ class Settings:
             mb_user_agent=_env("MB_USER_AGENT", d["mb_user_agent"].default),
             mb_url=_env("MB_URL", d["mb_url"].default).rstrip("/"),
             search_timeout_ms=int(_env("SEARCH_TIMEOUT_MS", str(d["search_timeout_ms"].default))),
+            search_max_s=float(_env("SEARCH_MAX_S", str(d["search_max_s"].default))),
             search_gap_s=float(_env("SEARCH_GAP_S", str(d["search_gap_s"].default))),
             search_response_limit=int(_env("SEARCH_RESPONSE_LIMIT", str(d["search_response_limit"].default))),
             search_file_limit=int(_env("SEARCH_FILE_LIMIT", str(d["search_file_limit"].default))),

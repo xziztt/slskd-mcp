@@ -23,7 +23,14 @@ class SlskdError(RuntimeError):
     pass
 
 
+class SearchIncomplete(SlskdError):
+    """The search neither finished nor stopped in time; its responses are unknown."""
+
+
 class SlskdClient:
+    poll_s = 1.5
+    stop_grace_s = 15.0
+
     def __init__(self, base_url: str, api_key: str, *, search_gap_s: float = 5.0,
                  transport: httpx.AsyncBaseTransport | None = None):
         # Soulseek servers penalise clients that search too often; never run two
@@ -58,9 +65,24 @@ class SlskdClient:
     async def application(self) -> dict:
         return await self._req("GET", "/application")
 
+    async def _wait_complete(self, sid: str, seconds: float) -> bool:
+        deadline = time.monotonic() + seconds
+        while time.monotonic() < deadline:
+            await asyncio.sleep(self.poll_s)
+            s = await self._req("GET", f"/searches/{sid}")
+            if s and s.get("isComplete"):
+                return True
+        return False
+
     async def search(self, text: str, *, timeout_ms: int = 15000, response_limit: int = 200,
-                     file_limit: int = 10000) -> list[dict]:
-        """Run a search to completion and return the raw responses."""
+                     file_limit: int = 10000, max_s: float = 60) -> list[dict]:
+        """Run a search to completion and return the raw responses.
+
+        slskd's searchTimeout is an INACTIVITY timeout (it restarts with every reply), so
+        a popular query can run well past it. slskd only stores the responses once the
+        search completes, so after max_s the search is stopped (PUT), which completes it
+        and keeps what has arrived, and only then read. A search that is still running is
+        never deleted: slskd would fail to finalise it ("DbUpdateConcurrencyException")."""
         async with self._search_lock:
             gap = self.search_gap_s - (time.monotonic() - self._last_search)
             if gap > 0:
@@ -70,20 +92,25 @@ class SlskdClient:
                 "id": sid, "searchText": text, "searchTimeout": timeout_ms,
                 "responseLimit": response_limit, "fileLimit": file_limit,
             })
+            complete = False
             try:
-                deadline = time.monotonic() + timeout_ms / 1000 + 20
-                while time.monotonic() < deadline:
-                    await asyncio.sleep(1.5)
-                    s = await self._req("GET", f"/searches/{sid}")
-                    if s and s.get("isComplete"):
-                        break
+                complete = await self._wait_complete(sid, max_s)
+                if not complete:
+                    try:
+                        await self._req("PUT", f"/searches/{sid}")   # stop; keeps responses
+                    except SlskdError:
+                        pass
+                    complete = await self._wait_complete(sid, self.stop_grace_s)
+                if not complete:
+                    raise SearchIncomplete(f"search for {text!r} did not complete")
                 return await self._req("GET", f"/searches/{sid}/responses") or []
             finally:
                 self._last_search = time.monotonic()
-                try:
-                    await self._req("DELETE", f"/searches/{sid}")
-                except SlskdError:
-                    pass
+                if complete:
+                    try:
+                        await self._req("DELETE", f"/searches/{sid}")
+                    except SlskdError:
+                        pass
 
     async def enqueue(self, username: str, files: list[dict]) -> Any:
         """files: [{"filename": <remote path>, "size": <bytes>}]"""

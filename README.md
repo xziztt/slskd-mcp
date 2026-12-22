@@ -29,7 +29,10 @@ file contents or tags.
 **Optional: organise.** slskd saves each download under the uploader's folder name (e.g.
 `[FLAC 24]/`). With `set_preferences(organize=true)`, a verified download is moved into
 `folder_template` (default `{artist}/{album} ({year})`), using the values from the files' own tags
-and falling back to MusicBrainz. Files are renamed on the same filesystem; tags are never changed.
+and falling back to MusicBrainz. A year already in the album tag (`Album (2013)`) is not added
+twice. A single track taken from a compilation (`compilation=1`, or an album artist such as
+"Various Artists" / "Artistes divers") is filed as `{artist}/Singles/` under the track's own artist.
+Files are renamed on the same filesystem; tags are never changed.
 Only the job's own files move, nothing is overwritten (a clash goes to `Album (Year) (2)`), and the
 old folder is removed only if it ends up empty. This needs `MUSIC_DIR` to be writable; on a
 read-only mount the step is skipped and reported.
@@ -49,7 +52,8 @@ read-only mount the step is skipped and reported.
 | `MUSIC_DIR` | unset | slskd's **download directory** as seen by this process (read-only is enough). Without it, the duplicate check and post-download verification are skipped |
 | `DATA_DIR` | `./data` | SQLite job store, library index, `audit.log` |
 | `HOST`, `PORT` | `127.0.0.1`, `8090` | listen address |
-| `SEARCH_TIMEOUT_MS` | `15000` | how long each Soulseek search collects replies |
+| `SEARCH_TIMEOUT_MS` | `15000` | slskd's search inactivity timeout (restarts with every reply) |
+| `SEARCH_MAX_S` | `60` | hard cap per search; it is then stopped, keeping the replies so far |
 | `SEARCH_GAP_S` | `5` | minimum pause between searches (the Soulseek server penalises floods) |
 | `SEARCH_RESPONSE_LIMIT`, `SEARCH_FILE_LIMIT` | `200`, `10000` | per-search caps |
 | `QUEUE_TIMEOUT_MIN` | `30` | still queued at the peer after this long, so fall back to the next candidate |

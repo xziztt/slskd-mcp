@@ -92,3 +92,50 @@ def test_template_validation(tmp_path):
     for bad in ("{genre}/{album}", "../{album}", "/abs/{album}"):
         with pytest.raises(ValueError):
             svc.set_prefs({"folder_template": bad})
+
+
+def test_album_year_already_in_tag_is_not_doubled(tmp_path):
+    src = tagged_mp3(tmp_path / "dl" / "01 - A.mp3", albumartist="X", album="Ibiza Annual 2013 (2013)",
+                     date="2013")
+    organize(tmp_path, [str(src)], FB)
+    assert (tmp_path / "X" / "Ibiza Annual 2013 (2013)" / "01 - A.mp3").exists()
+    assert not (tmp_path / "X" / "Ibiza Annual 2013 (2013) (2013)").exists()
+
+
+def test_strip_year_keeps_title_years_and_other_years():
+    from slskd_mcp.organize import strip_year
+    assert strip_year("1989 (2014)", "2014") == "1989"
+    assert strip_year("1989", "1989") == "1989"              # the year IS the title
+    assert strip_year("Live [1977]", "1977") == "Live"
+    assert strip_year("Hits (Remastered 2011)", "2011") == "Hits (Remastered 2011)"
+    assert strip_year("Album (1999)", "2005") == "Album (1999)"
+
+
+@pytest.mark.parametrize("va", ["Artistes divers", "Various Artists", "VA", "Verschiedene Interpreten"])
+def test_single_track_from_compilation_goes_to_artist_singles(tmp_path, va):
+    src = tagged_mp3(tmp_path / "Disc 01" / "1-05. Axwell - Center Of The Universe.mp3",
+                     albumartist=va, artist="Axwell", album="Ibiza Annual 2013 (2013)", date="2013")
+    out = organize(tmp_path, [str(src)], FB, kind="track")
+    assert (tmp_path / "Axwell" / "Singles" / src.name).exists(), out
+    assert "Disc 01" in out["removed_empty_folders"]
+
+
+def test_compilation_flag_alone_counts(tmp_path):
+    src = tagged_mp3(tmp_path / "dl" / "05 - Song.mp3", albumartist="DJ Mixer", artist="Axwell",
+                     album="Mix", compilation="1")
+    organize(tmp_path, [str(src)], FB, kind="track")
+    assert (tmp_path / "Axwell" / "Singles" / "05 - Song.mp3").exists()
+
+
+def test_album_job_from_compilation_keeps_album_folder(tmp_path):
+    src = tagged_mp3(tmp_path / "dl" / "01 - A.mp3", albumartist="Various Artists", artist="Axwell",
+                     album="Ibiza Annual 2013", date="2013")
+    organize(tmp_path, [str(src)], FB, kind="album")
+    assert (tmp_path / "Various Artists" / "Ibiza Annual 2013 (2013)" / "01 - A.mp3").exists()
+
+
+def test_single_track_from_artist_album_keeps_album_folder(tmp_path):
+    src = tagged_mp3(tmp_path / "dl" / "03 - B.mp3", albumartist="Axwell", artist="Axwell",
+                     album="Real Album", date="2015")
+    organize(tmp_path, [str(src)], FB, kind="track")
+    assert (tmp_path / "Axwell" / "Real Album (2015)" / "03 - B.mp3").exists()

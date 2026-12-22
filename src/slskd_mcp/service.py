@@ -15,7 +15,7 @@ from .matcher import (Candidate, Prefs, album_candidates, is_auto_ok, loose_albu
                       track_candidates)
 from .musicbrainz import MusicBrainz, MusicBrainzUnavailable, Release, Track, TrackTarget
 from .quality import TIER_LOSSLESS
-from .slskd_client import FAILED_STATES, SUCCEEDED, SlskdClient, SlskdError
+from .slskd_client import FAILED_STATES, SUCCEEDED, SearchIncomplete, SlskdClient, SlskdError
 from .store import ACTIVE, OPEN, Store
 from .text import norm, search_text
 from .organize import organize
@@ -189,7 +189,14 @@ class Service:
                 responses = _merge(responses, await self.slskd.search(
                     q, timeout_ms=self.s.search_timeout_ms,
                     response_limit=self.s.search_response_limit,
-                    file_limit=self.s.search_file_limit))
+                    file_limit=self.s.search_file_limit, max_s=self.s.search_max_s))
+            except SearchIncomplete as e:
+                if responses:
+                    continue  # an earlier query did complete: score what we have
+                return {"status": "error", "reason": "search_incomplete", "message": str(e),
+                        "next": "slskd did not finish or stop the search in time, so its "
+                                "results are unknown (not the same as 'nothing found'). "
+                                "Retry in a minute."}
             except SlskdError as e:
                 return {"status": "error", "reason": "slskd_unavailable", "message": str(e),
                         "next": "slskd is unreachable: check that its host is up and that "
@@ -469,7 +476,7 @@ class Service:
             fallback = {"artist": t.get("artist", ""), "year": t.get("year"),
                         "album": t.get("album") if "tracks" not in t else t.get("title")}
             org = await asyncio.to_thread(organize, self.s.music_dir, result.get("files", []),
-                                          fallback, prefs.folder_template)
+                                          fallback, prefs.folder_template, job["kind"])
             result["organize"] = org
             if org.get("location"):
                 result["location"] = [org["location"]]

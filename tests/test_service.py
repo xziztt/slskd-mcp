@@ -219,3 +219,14 @@ async def test_completed_download_is_verified_and_organized(tmp_path):
     dest = music / "Seventeen Years Old And Berlin Wall" / "Reflect (2017)" / "02 - Prism.mp3"
     assert dest.exists() and not (music / "[FLAC 24]").exists()
     assert job["result"]["organize"]["organized"] and job["result"]["location"] == [str(dest.parent)]
+
+
+async def test_incomplete_search_is_an_error_not_no_results(tmp_path):
+    from slskd_mcp.slskd_client import SearchIncomplete
+    svc, slskd = make(tmp_path, [], {"status": "resolved", "release": _release("In Rainbows")})
+
+    async def never(text, **k):
+        raise SearchIncomplete("search did not complete")
+    slskd.search = never
+    out = await svc.acquire(artist="Radiohead", album="In Rainbows")
+    assert out["status"] == "error" and out["reason"] == "search_incomplete"
