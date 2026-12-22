@@ -1,0 +1,27 @@
+# Rootless podman quadlet: ~/.config/containers/systemd/slskd-mcp.container
+[Unit]
+Description=slskd MCP server
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=${IMAGE}
+ContainerName=slskd-mcp
+# Run as the host user that owns the mounted directories.
+UserNS=keep-id:uid=${HOST_UID},gid=${HOST_GID}
+User=${HOST_UID}:${HOST_GID}
+EnvironmentFile=${ENV_FILE}
+Environment=SLSKD_URL=${SLSKD_URL}
+PublishPort=${PUBLISH_ADDR}:${PUBLISH_PORT}:8090
+# Read-only: slskd does the downloading; this server only reads the results.
+Volume=${MUSIC_DIR_HOST}:/music:ro
+Volume=${DATA_DIR_HOST}:/data
+PodmanArgs=--memory=512m
+
+[Service]
+Restart=on-failure
+RestartSec=5s
+TimeoutStartSec=300
+
+[Install]
+WantedBy=default.target

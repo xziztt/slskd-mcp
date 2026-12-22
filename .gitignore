@@ -1,0 +1,12 @@
+# secrets and per-deployment values
+.env
+deploy/deploy.env
+deploy/build/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite
+*.db
+data/

@@ -1,0 +1,254 @@
+{
+ "In Rainbows": {
+  "status": "resolved",
+  "release": {
+   "mbid": "90cf3f7e-a93a-45e0-8391-8863635ae0d5",
+   "release_group_mbid": "6e335887-60ba-38f0-95af-fae7774336bf",
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "year": 2007,
+   "disambiguation": "",
+   "tracks": [
+    {
+     "disc": 2,
+     "position": 1,
+     "title": "15 Step",
+     "length_s": 237.0
+    },
+    {
+     "disc": 2,
+     "position": 2,
+     "title": "Bodysnatchers",
+     "length_s": 242.0
+    },
+    {
+     "disc": 2,
+     "position": 3,
+     "title": "Nude",
+     "length_s": 255.0
+    },
+    {
+     "disc": 2,
+     "position": 4,
+     "title": "Weird Fishes/Arpeggi",
+     "length_s": 318.0
+    },
+    {
+     "disc": 2,
+     "position": 5,
+     "title": "All I Need",
+     "length_s": 229.0
+    },
+    {
+     "disc": 2,
+     "position": 6,
+     "title": "Faust Arp",
+     "length_s": 130.0
+    },
+    {
+     "disc": 2,
+     "position": 7,
+     "title": "Reckoner",
+     "length_s": 290.0
+    },
+    {
+     "disc": 2,
+     "position": 8,
+     "title": "House of Cards",
+     "length_s": 328.0
+    },
+    {
+     "disc": 2,
+     "position": 9,
+     "title": "Jigsaw Falling Into Place",
+     "length_s": 249.0
+    },
+    {
+     "disc": 2,
+     "position": 10,
+     "title": "Videotape",
+     "length_s": 280.0
+    }
+   ]
+  }
+ },
+ "Music Has the Right to Children": {
+  "status": "resolved",
+  "release": {
+   "mbid": "c77121b6-4552-3127-9f19-685a7f8f090f",
+   "release_group_mbid": "17d74d52-c92b-3b8d-9f87-218ab2d1c4a0",
+   "artist": "Boards of Canada",
+   "title": "Music Has the Right to Children",
+   "year": 1998,
+   "disambiguation": "",
+   "tracks": [
+    {
+     "disc": 1,
+     "position": 1,
+     "title": "Wildlife Analysis",
+     "length_s": 77.4
+    },
+    {
+     "disc": 1,
+     "position": 2,
+     "title": "An Eagle in Your Mind",
+     "length_s": 383.1
+    },
+    {
+     "disc": 1,
+     "position": 3,
+     "title": "The Color of the Fire",
+     "length_s": 105.4
+    },
+    {
+     "disc": 1,
+     "position": 4,
+     "title": "Telephasic Workshop",
+     "length_s": 395.5
+    },
+    {
+     "disc": 1,
+     "position": 5,
+     "title": "Triangles & Rhombuses",
+     "length_s": 110.4
+    },
+    {
+     "disc": 1,
+     "position": 6,
+     "title": "Sixtyten",
+     "length_s": 348.5
+    },
+    {
+     "disc": 1,
+     "position": 7,
+     "title": "Turquoise Hexagon Sun",
+     "length_s": 307.9
+    },
+    {
+     "disc": 1,
+     "position": 8,
+     "title": "Kaini Industries",
+     "length_s": 59.3
+    },
+    {
+     "disc": 1,
+     "position": 9,
+     "title": "Bocuma",
+     "length_s": 96.0
+    },
+    {
+     "disc": 1,
+     "position": 10,
+     "title": "Roygbiv",
+     "length_s": 151.4
+    },
+    {
+     "disc": 1,
+     "position": 11,
+     "title": "Rue the Whirl",
+     "length_s": 399.5
+    },
+    {
+     "disc": 1,
+     "position": 12,
+     "title": "Aquarius",
+     "length_s": 358.3
+    },
+    {
+     "disc": 1,
+     "position": 13,
+     "title": "Olson",
+     "length_s": 91.5
+    },
+    {
+     "disc": 1,
+     "position": 14,
+     "title": "Pete Standing Alone",
+     "length_s": 367.7
+    },
+    {
+     "disc": 1,
+     "position": 15,
+     "title": "Smokes Quantity",
+     "length_s": 187.5
+    },
+    {
+     "disc": 1,
+     "position": 16,
+     "title": "Open the Light",
+     "length_s": 265.2
+    },
+    {
+     "disc": 1,
+     "position": 17,
+     "title": "One Very Important Thought",
+     "length_s": 74.2
+    }
+   ]
+  }
+ },
+ "Get Lucky": {
+  "status": "ambiguous",
+  "reason": "several versions of this song exist",
+  "artist": "Daft Punk",
+  "title": "Get Lucky",
+  "options": [
+   {
+    "length_s": 369.6,
+    "label": "Drumless Edition",
+    "recording_mbids": [
+     "833f00e1-781f-4edd-90e4-e52712618862",
+     "dbeffc1d-8f04-483e-8d02-270ad4922b28"
+    ],
+    "release_count": 34,
+    "example_release": "Piece By Piece (Music From The Motion Picture) (2025)"
+   },
+   {
+    "length_s": 248.0,
+    "label": "radio edit",
+    "recording_mbids": [
+     "744787e9-444c-4494-a544-7640dafc0e9d"
+    ],
+    "release_count": 32,
+    "example_release": "NRJ Party Hits 2013 (?)"
+   }
+  ]
+ },
+ "Smells Like Teen Spirit": {
+  "status": "resolved",
+  "track": {
+   "artist": "Nirvana",
+   "title": "Smells Like Teen Spirit",
+   "length_s": 301.1,
+   "recording_mbid": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+   "album": null,
+   "version": ""
+  }
+ },
+ "Nude": {
+  "status": "ambiguous",
+  "reason": "several versions of this song exist",
+  "artist": "Radiohead",
+  "title": "Nude",
+  "options": [
+   {
+    "length_s": 257.2,
+    "label": "standard",
+    "recording_mbids": [
+     "f3bea96c-5ebf-4d37-990d-14f1bc281459"
+    ],
+    "release_count": 25,
+    "example_release": "In Rainbows (2007)"
+   },
+   {
+    "length_s": 248.8,
+    "label": "standard",
+    "recording_mbids": [
+     "e7d0bcb1-b79f-4c97-b0d5-e7e4f7113c4e"
+    ],
+    "release_count": 6,
+    "example_release": "Winter Chill (2008)"
+   }
+  ]
+ }
+}

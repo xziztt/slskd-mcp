@@ -1,0 +1,5922 @@
+{
+ "query": "daft punk get lucky",
+ "search": {
+  "searchText": "daft punk get lucky",
+  "state": "Completed, ResponseLimitReached",
+  "responseCount": 200,
+  "fileCount": 396
+ },
+ "responses": [
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories [album]\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44124979,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2014 - Random Access Memories\\4-08 - Get Lucky.dsf",
+     "size": 521428428,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2014 - Random Access Memories\\4-15 - Get Lucky (Club Mix).dsf",
+     "size": 895116343,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7983010,
+   "username": "user001"
+  },
+  {
+   "fileCount": 6,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories (24-88.2)\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15024963,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories (24-88.2)\\15 - Get Lucky (Club Mix).mp3",
+     "isVariableBitRate": false,
+     "length": 634,
+     "size": 25631722,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Various\\(2013 02) Now Thats What I Call Music 085\\01 - Daft Punk - Get Lucky [Featuring Pharrell Williams].mp3",
+     "isVariableBitRate": false,
+     "length": 249,
+     "size": 10060082,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Various\\(2013 02) Now Thats What I Call Music 085\\01 - Daft Punk - Get Lucky [Featuring Pharrell Williams].flac",
+     "length": 249,
+     "sampleRate": 44100,
+     "size": 29742301,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories (24-88.2)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133614796,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories (24-88.2)\\15 - Get Lucky (Club Mix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 234917505,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 75,
+   "uploadSpeed": 6685411,
+   "username": "user002"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44328196,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5081007,
+   "username": "user003"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135289950,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 15796044,
+   "username": "user004"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories\\08 - Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43784915,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8997447,
+   "username": "user005"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (10th Anniversary Edition)\\Disc 1\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511451,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 12181416,
+   "username": "user006"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 0,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.m4a",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 44147561,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6147782,
+   "username": "user007"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.lrc",
+     "size": 3162,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2053515,
+   "username": "user008"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\ENGLISH\\Daft Punk 2021 Essentials\\01 Get Lucky (feat. Pharrell Williams & Nile Rodgers) (Radio Edit).mp3",
+     "length": 248,
+     "size": 10036108,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\ENGLISH\\NOW That's What I Call Party Anthems (2020)\\50. Daft Punk - Get Lucky (Radio Edit).mp3",
+     "length": 248,
+     "size": 10155189,
+     "isLocked": false
+    },
+    {
+     "bitRate": 128,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk Random Access Memories 08 Get Lucky.mp3",
+     "length": 368,
+     "size": 5904196,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 769412,
+   "username": "user009"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511205,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5269953,
+   "username": "user010"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.flac",
+     "length": 293,
+     "sampleRate": 44100,
+     "size": 28984248,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 980796,
+   "username": "user011"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Get Lucky (2013) [Single]\\01 - Get Lucky (radio edit).mp3",
+     "isVariableBitRate": false,
+     "length": 248,
+     "size": 10077443,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7985795,
+   "username": "user012"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - 2013 - Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43584553,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 2208,
+   "uploadSpeed": 4717434,
+   "username": "user013"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08 Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 192000,
+     "size": 241056795,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8707925,
+   "username": "user014"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43719685,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 98,
+   "uploadSpeed": 6381747,
+   "username": "user015"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Music\\Daft Punk\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43668848,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3641589,
+   "username": "user016"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08. Get Lucky (feat. Pharrell Williams & Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43668171,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 10652571,
+   "username": "user017"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\! new\\Daft_Punk-Random_Access_Memories_Drumless_Edition-CD-FLAC-2023-PERFECT\\08-daft_punk-get_lucky_(drumless_edition)_(feat_pharrell_williams_and_nile_rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 36391905,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\audio\\Various - The Many Faces Of Daft Punk  2020(LP)\\08 - Karen Souza - Get Lucky (5prite Remix).flac",
+     "length": 435,
+     "sampleRate": 192000,
+     "size": 326190434,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 307,
+   "uploadSpeed": 89977,
+   "username": "user018"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 192000,
+     "size": 240814182,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3862474,
+   "username": "user019"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 29800213,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).lrc",
+     "size": 3126,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Get Lucky\\cover.jpg",
+     "size": 135745,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 105,
+   "uploadSpeed": 12728300,
+   "username": "user020"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories [ATMOS]\\1-08 Get Lucky (feat. Pharrell Williams and Nile Rodgers) (Dolby Atmos).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 67317950,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2732803,
+   "username": "user021"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133419913,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7856101,
+   "username": "user022"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43627940,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7123143,
+   "username": "user023"
+  },
+  {
+   "fileCount": 0,
+   "files": [],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 1,
+   "lockedFiles": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 351836692,
+     "isLocked": false
+    }
+   ],
+   "queueLength": 0,
+   "uploadSpeed": 2092696,
+   "username": "user024"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories [FLAC]\\08 - Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 44100,
+     "size": 71059958,
+     "isLocked": false
+    },
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 Get Lucky (feat. Pharrell Williams).m4a",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 13403089,
+     "isLocked": false
+    },
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Eps\\2013 - Get Lucky (feat. Pharrell Williams) [Daft Punk Remix] - EP\\01 Get Lucky (feat. Pharrell Williams) [Daft Punk Remix].m4a",
+     "isVariableBitRate": false,
+     "length": 632,
+     "size": 21587175,
+     "isLocked": false
+    },
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Single\\Get Lucky (Radio Edit) [feat. Pharrell Williams] - Single\\01 Get Lucky (Radio Edit) [feat. Pharrell Williams].m4a",
+     "isVariableBitRate": false,
+     "length": 247,
+     "size": 8793253,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 119,
+   "uploadSpeed": 4689855,
+   "username": "user025"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\DUFT PUNK\\Daft Punk - Random Access Memories (JP Deluxe Edition) 2013 320kbps CBR MP3 [VX]\\08 Daft Punk - Get Lucky (feat. Pharrell Williams).mp3",
+     "length": 369,
+     "size": 14834627,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 879093,
+   "username": "user026"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\music\\Daft Punk \u200e- Random Access Memories [SLSK FLAC 24-88]\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133419736,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3686432,
+   "username": "user027"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2023)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43540936,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 9972252,
+   "username": "user028"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08. Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14835654,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\_FLAC\\Random Access Memories (2013)\\08 - Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 44100,
+     "size": 71059958,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 893189,
+   "username": "user029"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.lrc",
+     "size": 3163,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.m4a",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44084037,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1017819,
+   "username": "user030"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\daft punk\\daft punk - random access memories (2013)\\08 \u2665 get lucky.flac",
+     "length": 370,
+     "sampleRate": 192000,
+     "size": 241056795,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8521485,
+   "username": "user031"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14809262,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6527323,
+   "username": "user032"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14855107,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 459257,
+   "username": "user033"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Albums\\2013 - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43692301,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\2023 - Random Access Memories (10th Anniversary Edition)\\Disc 1\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Compilations\\2023 - Random Access Memories (drumless edition)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43627078,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 490482,
+   "username": "user034"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43566385,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 9545163,
+   "username": "user035"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2013) - FLAC Vinyl\\08 - Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 44100,
+     "size": 71059958,
+     "isLocked": false
+    },
+    {
+     "bitRate": 260,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft_Punk-Random_Access_Memories_(Drumless_Edition)-2023-C4\\08-daft_punk-get_lucky_(drumless_edition)_(feat_pharrell_williams_and_nile_rodgers).mp3",
+     "length": 369,
+     "size": 12039489,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 1,
+   "uploadSpeed": 1433033,
+   "username": "user036"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43702285,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition) (2023)\\Daft Punk - Random Access Memories (drumless edition) - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118593681,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 16942542,
+   "username": "user037"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories (10th Anniversary Edition)\\08 - Get Lucky (feat. Pharrell Williams and Nile Rodgers).lrc",
+     "size": 4722,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 370,
+     "size": 14850008,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (Drumless Edition)\\08 - Get Lucky (Drumless Edition) (feat. Pharrell Williams and Nile Rodgers).mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15319265,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3229138,
+   "username": "user038"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013) [Digital 24Bit-96kHz]\\Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135197424,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6128277,
+   "username": "user039"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\musique\\top 2013\\Daughter - Get Lucky (Daft Punk cover).mp3",
+     "length": 294,
+     "size": 5908081,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2100843,
+   "username": "user040"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133545426,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2820782,
+   "username": "user041"
+  },
+  {
+   "fileCount": 5,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).flac",
+     "length": 247,
+     "sampleRate": 88200,
+     "size": 90987222,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).lrc",
+     "size": 3126,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\album.nfo",
+     "size": 3603,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\discart.jpg",
+     "size": 265949,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\folder.jpg",
+     "size": 449897,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6970090,
+   "username": "user042"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Albums\\Daft Punk - Random Access Memories (FLAC)\\08 - Get Lucky  (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133611407,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2963808,
+   "username": "user043"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133540259,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\15 Get Lucky (Club mix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 234959676,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6462338,
+   "username": "user044"
+  },
+  {
+   "fileCount": 6,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\NRJ\\2013 - NRJ Music Awards 2014 15th Edition\\121. Daft Punk feat. Pharrell Williams - Get Lucky.flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 30518512,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\NRJ\\2013 - NRJ Party Hits 2013\\01 - Daft Punk - Get Lucky (feat. Pharrell Williams) (Radio Edit).flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 30665420,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2013 - 538 Hitzone Best Of 2013\\CD2\\01 - Daft Punk ft. Pharrell Williams - Get Lucky.mp3",
+     "length": 248,
+     "size": 10076515,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Compilations\\500 Greatest Songs of All Time - Rolling Stone Magazine 2021\\465. Daft Punk - Get Lucky (feat. Pharrell Williams & Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43773334,
+     "isLocked": false
+    },
+    {
+     "bitRate": 264,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Billboard Hot 100 Year End 1920-2017\\2013\\014 - Get Lucky - Daft Punk ft. Pharell Williams.mp3",
+     "length": 248,
+     "size": 8305443,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Studio\\2013 - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43588734,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 141,
+   "uploadSpeed": 1573750,
+   "username": "user045"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\04_Random Access Memories\\08 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 368,
+     "size": 14810552,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2516200,
+   "username": "user046"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Albums\\2013 - Random Access Memories\\2-02 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 137976674,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 5,
+   "uploadSpeed": 4535116,
+   "username": "user047"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\108 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43803750,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1356666,
+   "username": "user048"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (10th Anniversary Edition) - Disc 1\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43711094,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 13,
+   "uploadSpeed": 4530273,
+   "username": "user049"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43540936,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2105409,
+   "username": "user050"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (Drumless Edition)\\08 - Get Lucky (Drumless Edition) (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 69985834,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (Drumless Edition)\\08 - Get Lucky (Drumless Edition) (feat. Pharrell Williams and Nile Rodgers).lrc",
+     "size": 4660,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 557090,
+   "username": "user051"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013] Random Access Memories\\08. Get Lucky.mp3",
+     "length": 369,
+     "size": 14789135,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 435,
+   "uploadSpeed": 583331,
+   "username": "user052"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - 2013 - Random Access Memories [FLAC]\\108 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43604254,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 773706,
+   "username": "user053"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118548415,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4192466,
+   "username": "user054"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "length": 369,
+     "size": 14854831,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 16,
+   "uploadSpeed": 1179962,
+   "username": "user055"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 114706366,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133380003,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\15. Daft Punk - Get Lucky (Club Mix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 234682700,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2856161,
+   "username": "user056"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 8809819,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6120019,
+   "username": "user057"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\2-02 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 9390001,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 268286,
+   "username": "user058"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 242,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 - Get Lucky.mp3",
+     "length": 370,
+     "size": 11224213,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 2,
+   "uploadSpeed": 806236,
+   "username": "user059"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\music\\Daft Punk - Random Access Memories\\08 - Get Lucky (feat. Pharrell Williams).mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14892211,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3849260,
+   "username": "user060"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories\\CD 1\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 1,
+   "uploadSpeed": 1452488,
+   "username": "user061"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (2013)\\CD 1\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2287689,
+   "username": "user062"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08.13 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15336769,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1504908,
+   "username": "user063"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 366,
+     "sampleRate": 96000,
+     "size": 130035909,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 13520940,
+   "username": "user064"
+  },
+  {
+   "fileCount": 14,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).flac",
+     "length": 247,
+     "sampleRate": 88200,
+     "size": 90816658,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - \u30b2\u30c3\u30c8\u30fb\u30e9\u30c3\u30ad (\u30e9\u30b8\u30aa\u30fb\u30a8\u30c7\u30a3\u30c3\u30c8).mp3",
+     "isVariableBitRate": false,
+     "length": 248,
+     "size": 10081079,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\album.nfo",
+     "size": 342,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\discart.jpg",
+     "size": 265949,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\folder.jpg",
+     "size": 66456,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (Daft Punk remix) (2013)\\Daft Punk - Get Lucky (Daft Punk remix) - 01 - Get Lucky (Daft Punk remix).flac",
+     "length": 632,
+     "sampleRate": 44100,
+     "size": 74688238,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky (Daft Punk remix) (2013)\\album.nfo",
+     "size": 318,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (Daft Punk remix) (2013)\\discart.jpg",
+     "size": 110610,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (Daft Punk remix) (2013)\\folder.jpg",
+     "size": 213756,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Get Lucky (Razihel remix) (2013)\\Daft Punk - Get Lucky (Razihel remix) - 01 - Get Lucky (Razihel remix).mp3",
+     "isVariableBitRate": false,
+     "length": 317,
+     "size": 12694011,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky (Razihel remix) (2013)\\album.nfo",
+     "size": 302,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133551878,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 109481627,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition) (2023)\\Daft Punk - Random Access Memories (drumless edition) - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 109481627,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8709457,
+   "username": "user065"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43738059,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 11345818,
+   "username": "user066"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133545426,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7931851,
+   "username": "user067"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get lucky.mp3",
+     "length": 365,
+     "size": 8780113,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 34,
+   "uploadSpeed": 1538046,
+   "username": "user068"
+  },
+  {
+   "fileCount": 8,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Unknown Album\\Get Lucky (M's lowering The Standard.wav",
+     "length": 402,
+     "sampleRate": 44100,
+     "size": 70912844,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Unknown Album\\Get Lucky (Tom Lue Piano Remix).mp3",
+     "length": 323,
+     "size": 13078335,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\www.soundcloud.com_dropoutorchestra\\Get Lucky (Drop Out Orchestra Edit).mp3",
+     "length": 331,
+     "size": 13542311,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Unknown Album\\Get Lucky (M's lowering The Standard.wav",
+     "length": 402,
+     "sampleRate": 44100,
+     "size": 70912844,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Unknown Album\\Get Lucky (Tom Lue Piano Remix).mp3",
+     "length": 323,
+     "size": 13078335,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\www.soundcloud.com_dropoutorchestra\\Get Lucky (Drop Out Orchestra Edit).mp3",
+     "length": 331,
+     "size": 13542311,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\TO TRANSFER TO MAINDRIVE\\Balearic\\Daughter - Get Lucky (Daft Punk Cover) (Donatello Edit).mp3",
+     "length": 426,
+     "size": 17079914,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\TO TRANSFER TO MAINDRIVE\\Balearic\\Daughter - Get Lucky (Daft Punk Cover) (Holtoug Edit).mp3",
+     "length": 398,
+     "size": 15951962,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 237,
+   "uploadSpeed": 978469,
+   "username": "user069"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\[2013] Random Access Memories (24bit_88.2kHz)\\08 Get Lucky [feat. Pharrell Williams].mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 8823131,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8967866,
+   "username": "user070"
+  },
+  {
+   "fileCount": 0,
+   "files": [],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 1,
+   "lockedFiles": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43049573,
+     "isLocked": false
+    }
+   ],
+   "queueLength": 0,
+   "uploadSpeed": 2024041,
+   "username": "user071"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118548415,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 925161,
+   "username": "user072"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 189,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Udemy - Music Theory for Electronic Music COMPLETE Parts 1, 2, & 3\\14. Analysis Get Lucky (Daft Punk)\\1. Analysis Get Lucky (Daft Punk).mp4",
+     "isVariableBitRate": false,
+     "length": 1544,
+     "size": 72927067,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 636,
+   "uploadSpeed": 387900,
+   "username": "user073"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Random Access Memories (2013)\\Disc 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.lrc",
+     "size": 4672,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Random Access Memories (2013)\\Disc 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15031758,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1711828,
+   "username": "user074"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - 2013 - Random Access Memories (2023 Drumless Edition) (24bit-88.2kHz)\\08 Get Lucky (Drumless Edition) (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118593681,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2013) [24-96] {LP -Smurfer}\\08 - Get Lucky.flac",
+     "length": 367,
+     "sampleRate": 96000,
+     "size": 136828668,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories - PB2023\\08 - Get Lucky (feat. Pharrell Williams).flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 142886597,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 8,
+   "uploadSpeed": 1705430,
+   "username": "user075"
+  },
+  {
+   "fileCount": 9,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Album\\2013 - Random Access Memories (Limited Box Set Edition)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133616837,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Album\\2013 - Random Access Memories (Limited Box Set Edition)\\15 - Get Lucky (Club Mix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 234919546,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Album\\2013 - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135408269,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Album\\2023 - Random Access Memories (10th Anniversary Edition)(Vinyl)\\1-08 - Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 192000,
+     "size": 242632969,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Album\\2023 - Random Access Memories (10th Anniversary Edition)\\1-08 - Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133551878,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Single\\Get Lucky (Single)\\01 - Get Lucky (Daft Punk Remix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 235303040,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Single\\Get Lucky (Single)\\02 - Get Lucky (Album Version).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 134000331,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Single\\Get Lucky (Single)\\03 - Get Lucky (Radio Edit).flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 52148872,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Single\\Get Lucky (Single)\\cover.jpg",
+     "size": 615800,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 20,
+   "uploadSpeed": 8075850,
+   "username": "user076"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk;Pharrell Williams;Nile Rodgers\\Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]\\Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers].flac",
+     "length": 248,
+     "sampleRate": 44100,
+     "size": 29879313,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3299030,
+   "username": "user077"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08. Get Lucky (Feat Pharrell Williams).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43514299,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\15. Get Lucky (Daft Punk Remix).mp3",
+     "isVariableBitRate": false,
+     "length": 634,
+     "size": 25401959,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3406865,
+   "username": "user078"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\music\\Daft Punk\\Daft Punk - Random Access Memories - 08 - Get Lucky.lrc",
+     "size": 4755,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118441477,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.lrc",
+     "size": 4755,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 14232614,
+   "username": "user079"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Get Lucky.flac",
+     "length": 366,
+     "sampleRate": 96000,
+     "size": 130140487,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 239,
+   "uploadSpeed": 1513027,
+   "username": "user080"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky (feat. Pharrell William.mp3",
+     "length": 365,
+     "size": 9588407,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 858973,
+   "username": "user081"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\FLAC\\Daft Punk - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 138980173,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 5,
+   "uploadSpeed": 1226421,
+   "username": "user082"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "code": 1,
+     "extension": "opus",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk - 08 - Get Lucky.opus",
+     "size": 9355129,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2606512,
+   "username": "user083"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43700890,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4100380,
+   "username": "user084"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories - Daft Punk\\08 - Get Lucky - Daft Punk.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43701851,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 28,
+   "uploadSpeed": 3080521,
+   "username": "user085"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43808076,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1296738,
+   "username": "user086"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition)\\08 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14897111,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14907769,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5696184,
+   "username": "user087"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\#DSF\\Daft Punk - Random Access Memories (DSD128 15 IPS Half-Inch Reel-to-Reel Master Tapes)\\08 Get Lucky.dsf",
+     "size": 521860547,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\#DSF\\Daft Punk - Random Access Memories (DSD128 15 IPS Half-Inch Reel-to-Reel Master Tapes)\\15 Get Lucky (Daft Punk Remix).dsf",
+     "size": 895603734,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511205,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition) (2023)\\Daft Punk - Random Access Memories (drumless edition) - 08 - Get Lucky (Drumless Edition).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 36490396,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 98,
+   "uploadSpeed": 1401337,
+   "username": "user088"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14975949,
+     "isLocked": false
+    },
+    {
+     "bitRate": 259,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Vitamin String Quartet\\Vitamin String Quartet Performs Daft Punk\u2019s Random Access Memories\\Vitamin String Quartet - Get Lucky.mp3",
+     "isVariableBitRate": true,
+     "length": 294,
+     "size": 9972423,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4480047,
+   "username": "user089"
+  },
+  {
+   "fileCount": 0,
+   "files": [],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 2,
+   "lockedFiles": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories [SACD]\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 104737759,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories [SACD]\\15 - Get Lucky (Daft Punk Remix, Single).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 179148972,
+     "isLocked": false
+    }
+   ],
+   "queueLength": 0,
+   "uploadSpeed": 2148347,
+   "username": "user090"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44123648,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.lrc",
+     "size": 4674,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1965890,
+   "username": "user091"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2023-January-11-Dance\\VA-Ultimix_194-UM-194-CD-FLAC-2013-WRE\\01-daft_punk_feat._pharrell-get_lucky_(mix_by_brian_roche).flac",
+     "length": 310,
+     "sampleRate": 44100,
+     "size": 39482301,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2023-March-26-Pop\\Daft_Punk-Random_Access_Memories-24-88-WEB-FLAC-2013-OBZEN\\08-daft_punk_feat._pharrell_williams-get_lucky-c3f4464a.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511205,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 301,
+   "uploadSpeed": 451096,
+   "username": "user092"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\music\\Daft Punk - Random Access Memories (2013) [FLAC 24.96] vinyl\\C2 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135173350,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\music\\Deezer\\1929 - Daft Punk - Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43784915,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5450112,
+   "username": "user093"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Billboard Year End Charts Hot 100 Songs\\2013\\014.  Daft Punk - Get Lucky.lrc",
+     "size": 1721,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Billboard Year End Charts Hot 100 Songs\\2013\\014.  Daft Punk - Get Lucky.opus",
+     "length": 366,
+     "size": 7655362,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 Daft Punk - Random Access Memories\\08 Get Lucky.opus",
+     "length": 369,
+     "size": 7715849,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2150431,
+   "username": "user094"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013  -  Random Access Memories\\8. Get Lucky.mp3",
+     "length": 368,
+     "size": 14790183,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 573792,
+   "username": "user095"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43666315,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1750131,
+   "username": "user096"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft.Punk.Pharrell.Williams.Nile.Rodgers-Get.Lucky.Daft.Punk.Remix.-24BIT-WEBFLAC-2013-STASIAUDIO\\01. Daft Punk feat. Pharrell Williams - Get Lucky (Daft Punk Remix)-STASIAUDIO.flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 211908162,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Daft.Punk.Pharrell.Williams.Nile.Rodgers-Get.Lucky.Daft.Punk.Remix.-24BIT-WEBFLAC-2013-STASIAUDIO\\STASIAUDIO.nfo",
+     "size": 8039,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Daft.Punk.Pharrell.Williams.Nile.Rodgers-Get.Lucky.Daft.Punk.Remix.-24BIT-WEBFLAC-2013-STASIAUDIO\\cover.jpg",
+     "size": 96356,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118477806,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 10030848,
+   "username": "user097"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories\\Daft Punk - Random Access Memories - 08 - Get Lucky (feat Pharrell Williams).opus",
+     "size": 5772112,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 150,
+   "uploadSpeed": 793102,
+   "username": "user098"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition) (2023)\\Daft Punk - Random Access Memories (drumless edition) - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 36908878,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2805680,
+   "username": "user099"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Studio Album\\2013 \u2013 Random Access Memories\\08 \u2013 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135292881,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8005304,
+   "username": "user100"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013) [FLAC 24bit]\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133551878,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3557854,
+   "username": "user101"
+  },
+  {
+   "fileCount": 5,
+   "files": [
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (Daft Punk remix).m4a",
+     "isVariableBitRate": false,
+     "length": 625,
+     "size": 12754247,
+     "isLocked": false
+    },
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 02 - Get Lucky (album version).m4a",
+     "isVariableBitRate": false,
+     "length": 368,
+     "size": 7566869,
+     "isLocked": false
+    },
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 03 - Get Lucky (radio edit).m4a",
+     "isVariableBitRate": false,
+     "length": 246,
+     "size": 5105713,
+     "isLocked": false
+    },
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Get Lucky (feat. Pharrell Williams & Nile Rodgers) (2013)\\Daft Punk - Get Lucky (feat. Pharrell Williams & Nile Rodgers) - 01 - Get Lucky (Daft Punk Remix).m4a",
+     "isVariableBitRate": false,
+     "length": 632,
+     "size": 12824536,
+     "isLocked": false
+    },
+    {
+     "bitRate": 160,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.m4a",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 7487732,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 2,
+   "uploadSpeed": 1054144,
+   "username": "user102"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43627940,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4978761,
+   "username": "user103"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 266,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk - Random Access Memories - 08 - Get Lucky.mp3",
+     "length": 369,
+     "size": 12340170,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1339868,
+   "username": "user104"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44093065,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3689583,
+   "username": "user105"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\108 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43597482,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3248605,
+   "username": "user106"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14832582,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3909009,
+   "username": "user107"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43588734,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6598000,
+   "username": "user108"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\i gave this laptop three fiddy viruses for these songs\\(2013) Daft Punk - Random Access Memories (+Horizon)\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43461508,
+     "isLocked": false
+    },
+    {
+     "bitRate": 128,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\i gave this laptop three fiddy viruses for these songs\\(2013) Daft Punk - Random Access Memories (+Horizon)\\DAFT PUNK \uff02Get Lucky\uff02 LIFELIKE Remix-169509210.mp3",
+     "isVariableBitRate": false,
+     "length": 279,
+     "size": 4463565,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2013) Daft Punk - Random Access Memories (+Horizon)\\bonus content I like\\Get Lucky (extended)- Daft Punk feat. Pharrell Williams.flac",
+     "length": 632,
+     "sampleRate": 44100,
+     "size": 130075773,
+     "isLocked": false
+    },
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\i gave this laptop three fiddy viruses for these songs\\(2015) Daniel En Test - Mr. Oizo Latinoamerica Radio Oficial (Vol. 1)\\07 Get Lucky Fan - Lloro por Daft Punk.m4a",
+     "isVariableBitRate": false,
+     "length": 43,
+     "size": 1600787,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4021049,
+   "username": "user109"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43951509,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition) (2023)\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14860412,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5649643,
+   "username": "user110"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]\\01 - Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers].flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 51507502,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]\\01 - Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers].lrc",
+     "size": 3038,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]\\album.nfo",
+     "size": 1482,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2049676,
+   "username": "user111"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk feat. Pharrell Williams & Nile Rodgers\\Get Lucky (radio edit)\\01 Get Lucky (radio edit).m4a",
+     "isVariableBitRate": false,
+     "length": 249,
+     "size": 9007199,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk feat. Pharrell Williams & Nile Rodgers\\Get Lucky (radio edit)\\cover.jpg",
+     "size": 211640,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1640809,
+   "username": "user112"
+  },
+  {
+   "fileCount": 5,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Albums\\Random Access Memories [2013]\\08. Get Lucky.flac",
+     "length": 370,
+     "sampleRate": 44100,
+     "size": 71226713,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Albums\\Random Access Memories [2013]\\08. Get Lucky.lrc",
+     "size": 4672,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\R\\V.A. - Remember...the 2010s (2026 Various) [Flac 16-44]\\42. Daft Punk - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43843038,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\R\\V.A. - Remember...the 2010s (2026 Various) [Flac 16-44]\\42. Daft Punk - Get Lucky.lrc",
+     "size": 3115,
+     "isLocked": false
+    },
+    {
+     "bitRate": 239,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\torrents\\Various Artists - Indie Rock Playlist Even More Covers (2020)\\20 - San Cisco - Get Lucky (Daft Punk).mp3",
+     "isVariableBitRate": true,
+     "length": 224,
+     "size": 6834136,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3974317,
+   "username": "user113"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118481964,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 12,
+   "uploadSpeed": 160349,
+   "username": "user114"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\disco\\Daft Punk - Random Access Memories\\08 - Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43784915,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 226565,
+   "username": "user115"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43651286,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 11147147,
+   "username": "user116"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133433342,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 0,
+   "username": "user117"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43746958,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7334134,
+   "username": "user118"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 8779776,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 11,
+   "uploadSpeed": 1514061,
+   "username": "user119"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (10th Anniversary Edition) (2023) Mp3 320kbps [PMEDIA] \u2b50\ufe0f\\CD1\\08. Get Lucky.mp3",
+     "size": 14847671,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44067295,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 26,
+   "uploadSpeed": 1723732,
+   "username": "user120"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\share\\Daft Punk - Random Access Memories (JP Deluxe Edition) 2013 320kbps CBR MP3 [VX]\\08 Daft Punk - Get Lucky (feat. Pharrell Williams).mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14834627,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\share\\Daft Punk - Random Access Memories\\08 - Daft Punk - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43720623,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6683992,
+   "username": "user121"
+  },
+  {
+   "fileCount": 5,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\01-01 - Get Lucky (Daft Punk remix).flac",
+     "length": 625,
+     "sampleRate": 96000,
+     "size": 222045431,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\01-02 - Get Lucky (album version).flac",
+     "length": 368,
+     "sampleRate": 96000,
+     "size": 129848190,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\01-03 - Get Lucky (radio edit).flac",
+     "length": 246,
+     "sampleRate": 96000,
+     "size": 87630724,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\01-08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133528985,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (Drumless Edition) (2023)\\01-08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118560456,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1291072,
+   "username": "user122"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\(2023) Random Access Memories (Drumless Edition)\\08 - Get Lucky.m4a",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14883492,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\(2023) Random Access Memories\\Disc 1\\08 - Get Lucky (Drumless Edition) (feat. Pharrell Williams and Nile Rodgers).lrc",
+     "size": 3416,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\(2023) Random Access Memories\\Disc 1\\08 - Get Lucky.lrc",
+     "size": 3114,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1316795,
+   "username": "user123"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\01-08 - Daft Punk - Get Lucky [FLAC].flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43629520,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7693307,
+   "username": "user124"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133555943,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 14080082,
+   "username": "user125"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 0,
+     "code": 1,
+     "extension": "webm",
+     "filename": "share\\Music Videos\\George Barnett\\Get Lucky (Daft Punk Cover).webm",
+     "isVariableBitRate": false,
+     "length": 231,
+     "size": 10311304,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4175202,
+   "username": "user126"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013-05-22 - Random Access Memories\\0108 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14856044,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 1,
+   "uploadSpeed": 4538408,
+   "username": "user127"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (10th Anniversary Edition)\\1-08 Get Lucky.mp3",
+     "length": 369,
+     "size": 14851944,
+     "isLocked": false
+    },
+    {
+     "bitRate": 257,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.m4a",
+     "length": 369,
+     "size": 13035249,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1582675,
+   "username": "user128"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\D\\Daft Punk\\Daft Punk - R.A.M. - 08 - Get Lucky.mp3",
+     "length": 369,
+     "size": 14776237,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 419,
+   "uploadSpeed": 1443733,
+   "username": "user129"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2014)\\02 - Random Access Memories - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 136274374,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2014)\\15 - Random Access Memories - Get Lucky (Club Mix).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 237565672,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 533674,
+   "username": "user130"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43799158,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (Drumless Edition) (2023)\\08 Get Lucky (Drumless Edition) (ft. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 36643729,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3395311,
+   "username": "user131"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) _feat_\\01 Get Lucky (Radio Edit) _feat_.mp3",
+     "isVariableBitRate": false,
+     "length": 248,
+     "size": 7986370,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) _feat_\\AlbumArtSmall.jpg",
+     "size": 5653,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) _feat_\\Folder.jpg",
+     "size": 22938,
+     "isLocked": false
+    },
+    {
+     "bitRate": 256,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 11953264,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1698802,
+   "username": "user132"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\500 Greatest Songs of All Time\\500 Greatest Songs of All Time\\465 - Daft Punk - Get Lucky (feat. Pharrell Williams & Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43773334,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43689882,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5231377,
+   "username": "user133"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43461986,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8261530,
+   "username": "user134"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013-05-17] Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43627940,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 524507,
+   "username": "user135"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08 - Daft Punk - Random Access Memories - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43489860,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08 - Daft Punk - Random Access Memories - Get Lucky.lrc",
+     "size": 3114,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 637860,
+   "username": "user136"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\music\\Daft Punk\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit) FLAC 24bit.flac",
+     "length": 247,
+     "sampleRate": 88200,
+     "size": 90798509,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\12 Vinyl 02\\Daft Punk - Random Access Memories - 02 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511333,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6713122,
+   "username": "user137"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 Daft Punk - Get Lucky (feat. Pharrell Williams and Nile Rodgers).mp3",
+     "length": 365,
+     "size": 14649095,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 1,
+   "uploadSpeed": 1198526,
+   "username": "user138"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Daft Punk - Get Lucky (feat. Pharrell Williams & Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43667999,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Daft Punk - Get Lucky (feat. Pharrell Williams & Nile Rodgers).lrc",
+     "size": 2361,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5081615,
+   "username": "user139"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories (Drumless Edition)\\08. Get Lucky (Drumless Edition) (ft. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118446478,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08. Get Lucky (feat. Pharrell Williams and Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133413734,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8115423,
+   "username": "user140"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Get Lucky (2013) CD-R\\01 - \u30b2\u30c3\u30c8\u30fb\u30e9\u30c3\u30ad \u30e9\u30b8\u30aa\u30fb\u30a8\u30c7\u30a3\u30c3\u30c8.mp3",
+     "isVariableBitRate": false,
+     "length": 248,
+     "size": 10081040,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4314181,
+   "username": "user141"
+  },
+  {
+   "fileCount": 0,
+   "files": [],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 3,
+   "lockedFiles": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\[2013] Random Access Memories (10th Anniversary Edition)\\CD1\\08 - Get Lucky (feat. Pharrell Williams and Nile Rodger.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 76742213,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013] Random Access Memories (Drumless Edition)\\08 - Get Lucky (Drumless Edition) (ft. Pharrell William.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 69884879,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013] Random Access Memories\\08 - Get Lucky (feat. Pharrell Williams and Nile Rodger.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 76701095,
+     "isLocked": false
+    }
+   ],
+   "queueLength": 0,
+   "uploadSpeed": 1292152,
+   "username": "user142"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14850048,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1475413,
+   "username": "user143"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 2117,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\HOME\\The Atlantic Tapes\\18 Daft Punk - Get Lucky Remix.m4a",
+     "length": 105,
+     "size": 21024876,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 566836,
+   "username": "user144"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08. Daft Punk feat. Pharrell Williams - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43927963,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 874667,
+   "username": "user145"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14835437,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 4855760,
+   "username": "user146"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43793916,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.lrc",
+     "size": 4755,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 8644317,
+   "username": "user147"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013) [MP3 192]\\08 - Get lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 8780113,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2453039,
+   "username": "user148"
+  },
+  {
+   "fileCount": 10,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk_Get Lucky_01_Get Lucky (radio edit).flac",
+     "length": 247,
+     "sampleRate": 88200,
+     "size": 90798509,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk_Get Lucky_01_Get Lucky (radio edit).jpg",
+     "size": 177302,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk_Get Lucky_01_Get Lucky (radio edit).lrc",
+     "size": 3126,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "png",
+     "filename": "share\\Daft Punk\\Get Lucky\\Daft Punk_Get Lucky_01_Get Lucky (radio edit).png",
+     "size": 77504,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "nfo",
+     "filename": "share\\Daft Punk\\Get Lucky\\album.nfo",
+     "size": 787,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition)\\Daft Punk_Random Access Memories (drumless edition)_08_Get Lucky (Drumless Edition).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 36391905,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition)\\Daft Punk_Random Access Memories (drumless edition)_08_Get Lucky (Drumless Edition).lrc",
+     "size": 3229,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "txt",
+     "filename": "share\\Daft Punk\\Random Access Memories (drumless edition)\\Daft Punk_Random Access Memories (drumless edition)_08_Get Lucky (Drumless Edition).txt",
+     "size": 3416,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118536134,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.lrc",
+     "size": 4671,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2871709,
+   "username": "user149"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44103219,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "opus",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\08 - Get Lucky.opus",
+     "size": 6182662,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2335515,
+   "username": "user150"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories [2013-05-17]\\8. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43639698,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 13709620,
+   "username": "user151"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - random access memories LOWQ\\08 Get Lucky.mp3",
+     "length": 369,
+     "size": 14876148,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 0,
+   "username": "user152"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Daft Punk feat. Pharrell Williams - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43766744,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 11453050,
+   "username": "user153"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky [2013]\\01 Daft Punk - CD-01 - Get Lucky (Daft Punk remix).flac",
+     "length": 625,
+     "sampleRate": 96000,
+     "size": 222045431,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky [2013]\\02 Daft Punk - CD-01 - Get Lucky (album version).flac",
+     "length": 368,
+     "sampleRate": 96000,
+     "size": 131023017,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky [2013]\\03 Daft Punk - CD-01 - Get Lucky (radio edit).flac",
+     "length": 246,
+     "sampleRate": 96000,
+     "size": 88805575,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories [2013]\\08 Daft Punk - CD-01 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43566331,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 763535,
+   "username": "user154"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky (Featuring Pharrell Williams).mp3",
+     "length": 365,
+     "size": 14816479,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1550765,
+   "username": "user155"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\Daft Punk_Random Access Memories_08_Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15851182,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 876208,
+   "username": "user156"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\complete\\Daft Punk - Random Access Memory\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43630374,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 53,
+   "uploadSpeed": 1841138,
+   "username": "user157"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 192,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 365,
+     "size": 8806747,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5404212,
+   "username": "user158"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118477806,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1471609,
+   "username": "user159"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 69824121,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7177233,
+   "username": "user160"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "code": 1,
+     "extension": "opus",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 Get Lucky.opus",
+     "size": 15423351,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "opus",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.opus",
+     "size": 15423351,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1483042,
+   "username": "user161"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories [ATMOS]\\1-08 Get Lucky (feat. Pharrell Williams and Nile Rodgers) (Dolby Atmos).flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 67317950,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 0,
+   "username": "user162"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 0,
+     "code": 1,
+     "extension": "m4a",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.m4a",
+     "isVariableBitRate": false,
+     "length": 368,
+     "size": 11816032,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2642220,
+   "username": "user163"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) [feat. Pharrell W\\01 Get Lucky (Radio Edit) [feat. Pha.mp3",
+     "length": 247,
+     "size": 9957756,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "length": 369,
+     "size": 14850870,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Get Lucky (Radio Edit) [feat. Pharrell W\\01 Get Lucky (Radio Edit) [feat. Pha.mp3",
+     "length": 247,
+     "size": 9957756,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "length": 369,
+     "size": 14850870,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 11,
+   "uploadSpeed": 1188925,
+   "username": "user164"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43771519,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 0,
+   "username": "user165"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories\\Disc 01\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133551878,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 5962603,
+   "username": "user166"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories (2013)\\2014 HD dl of unknown origin\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 123669813,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories (2013)\\2014 HD dl of unknown origin\\15 Get Lucky (club mix) FOR HD PRODUCTION.flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 212600687,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories (2013)\\2023 10th Anniversary Edition Dolby Atmos Remix\\1-08 Get Lucky.lrc",
+     "size": 4909,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories (2013)\\2023 10th Anniversary Edition Dolby Atmos Remix\\1-08 Get Lucky.m4a",
+     "length": 369,
+     "size": 35600635,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 9,
+   "uploadSpeed": 2315757,
+   "username": "user167"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 15188455,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 891694,
+   "username": "user168"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft_Punk\\Random_Access_Memories\\08_Daft_Punk_-_Get_Lucky_(Feat._Pharrell_Williams_&_Nile_Rodgers).flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133540199,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft_Punk\\Random_Access_Memories\\15_Daft_Punk_-_Get_Lucky_(Club_Mix)_(Feat._Pharrell_Williams).flac",
+     "length": 634,
+     "sampleRate": 88200,
+     "size": 234959616,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 474455,
+   "username": "user169"
+  },
+  {
+   "fileCount": 15,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - About and Technologic Mashup (2021)\\06 - Dj Allan  Daft Punk X Rob & Jack - Get Lucky (DJ Allan I got U bootleg).mp3",
+     "length": 215,
+     "size": 8779084,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - About and Technologic Mashup (2021)\\19 - Tom Petty X Daft Punk - You Get Lucky (Adam Dutch Segue).mp3",
+     "length": 332,
+     "size": 13440022,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2013 Japanese Edition)\\08 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky.mp3",
+     "length": 369,
+     "size": 14848285,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2014 Limited Edition Box Set USB)\\08 - Daft Punk - Get Lucky.mp3",
+     "length": 369,
+     "size": 14828083,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2014 Limited Edition Box Set USB)\\15 - Daft Punk - Get Lucky (Club Mix).mp3",
+     "length": 634,
+     "size": 25442110,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2020 1.5'' IPS)\\08 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky.mp3",
+     "length": 369,
+     "size": 14833626,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (2020 1.5'' IPS)\\15 - Daft Punk feat. Paul Williams - Get Lucky (Daft Punk remix).mp3",
+     "length": 634,
+     "size": 25437762,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (2CD) (2023 10th Anniversary Edition)\\CD1\\08 - Daft Punk - Get Lucky.mp3",
+     "length": 369,
+     "size": 14849315,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (4CD) (2023 Complete Audiophile Edition)\\CD1 Dolby Atmos\\08 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky.mp3",
+     "length": 369,
+     "size": 14845521,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (4CD) (2023 Complete Audiophile Edition)\\CD2 Dolby Atmos Drumless Edition\\08 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky (Drumless Edition).mp3",
+     "length": 369,
+     "size": 14843504,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (4CD) (2023 Complete Audiophile Edition)\\CD3 Dolby Atmos Drumless Edition\\05 - Daft Punk - Get Lucky (Daft Punk remix).mp3",
+     "length": 634,
+     "size": 25439546,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (4CD) (2023 Complete Audiophile Edition)\\CD4 Master Reel\\08 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky.mp3",
+     "length": 369,
+     "size": 14836112,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (Drumless Edition) (2023)\\08 - Daft Punk feat. Pharrell Williams and Nile Rodgers - Get Lucky.mp3",
+     "length": 369,
+     "size": 14903877,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Technologic Time Mashup (2020)\\05 - Daft Punk Feat. Pharrell Williams - Get Lucky (Chorus First  short edit).mp3",
+     "length": 223,
+     "size": 9056761,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Technologic Time Mashup (2020)\\11 - Daft Punk Feat. Pharrell Williams - Get Lucky (Audio Jacker remix  Super short edit).mp3",
+     "length": 153,
+     "size": 6268999,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 75,
+   "uploadSpeed": 761097,
+   "username": "user170"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories [16-44.1]\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43630778,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Vitamin String Quartet\\(2016) Vitamin String Quartet Performs Daft Punk\u2019s Random Access Memories [16-44.1]\\08 - Get Lucky.flac",
+     "length": 293,
+     "sampleRate": 44100,
+     "size": 30391642,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7601474,
+   "username": "user171"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013]Random Access Memories (10th Vinyl Anniversary Edition)[flac]\\[08]Daft Punk - Get Lucky.flac",
+     "length": 368,
+     "sampleRate": 96000,
+     "size": 129778906,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013]Random Access Memories[flac]\\[08]Daft Punk - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43985245,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 989604,
+   "username": "user172"
+  },
+  {
+   "fileCount": 17,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories\\Random Access Memories (24 bit - 96 kHz Half-Inch 15 IPS Master Reel FLAC)\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 144790896,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories\\Random Access Memories (24 bit - 96 kHz Vinyl FLAC)\\08 Get Lucky (feat. Pharrell Williams).flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135657046,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories\\Random Access Memories (DSD128 15 IPS Half-Inch Reel-to-Reel Master Tapes)\\08 Get Lucky.dsf",
+     "size": 521860547,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Random Access Memories\\Random Access Memories (DSD128 15 IPS Half-Inch Reel-to-Reel Master Tapes)\\15 Get Lucky (Daft Punk Remix).dsf",
+     "size": 895603734,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Singles\\Get Lucky (24 bit - 192 kHz Vinyl FLAC)\\01 - Get Lucky (Daft Punk Remix).flac",
+     "length": 634,
+     "sampleRate": 192000,
+     "size": 437598127,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Singles\\Get Lucky (24 bit - 192 kHz Vinyl FLAC)\\02 - Get Lucky (Album Version).flac",
+     "length": 370,
+     "sampleRate": 192000,
+     "size": 241427802,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Singles\\Get Lucky (24 bit - 192 kHz Vinyl FLAC)\\03 - Get Lucky (Radio Edit).flac",
+     "length": 254,
+     "sampleRate": 192000,
+     "size": 164045694,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Singles\\Get Lucky (24 bit - 192 kHz Vinyl FLAC)\\cover.jpg",
+     "size": 85277,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Get Lucky (EU)\\01 - Get Lucky (Album Version).wav",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 65202968,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Get Lucky (EU)\\02 - Get Lucky (Radio Edit).wav",
+     "length": 248,
+     "sampleRate": 44100,
+     "size": 43820928,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2013 - Get Lucky (EU)\\Covers\\-tgI7qGEGZU.jpg",
+     "size": 93615,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2013 - Get Lucky (EU)\\Covers\\AypTjLrACUQ.jpg",
+     "size": 91280,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2013 - Get Lucky (EU)\\Covers\\Qk_7BS5qWyI.jpg",
+     "size": 25846,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\2013 - Get Lucky (EU)\\Covers\\zT6XQ3vNE7o.jpg",
+     "size": 52154,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Get Lucky (EU)\\image.cue",
+     "size": 506,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Get Lucky (EU)\\image.log",
+     "size": 1898,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\2013 - Get Lucky (EU)\\image_accurip.accurip",
+     "size": 720,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2786511,
+   "username": "user173"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\$VARIOUS\\Bardcore\\Daft Punk - Get Lucky (Bardcore, Medieval Style Cover).mp3",
+     "length": 230,
+     "size": 9230681,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\$VARIOUS\\Bardcore\\Daft Punk - Get Lucky (Medieval Style, Bardcore, Speed Up).mp3",
+     "length": 196,
+     "size": 7908466,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 567,
+   "uploadSpeed": 39714452,
+   "username": "user174"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43578881,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Single\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (Daft Punk remix).flac",
+     "length": 625,
+     "sampleRate": 44100,
+     "size": 67580874,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Single\\Get Lucky (2013)\\Daft Punk - Get Lucky - 02 - Get Lucky (album version).flac",
+     "length": 368,
+     "sampleRate": 44100,
+     "size": 39820537,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Single\\Get Lucky (2013)\\Daft Punk - Get Lucky - 03 - Get Lucky (radio edit).flac",
+     "length": 246,
+     "sampleRate": 44100,
+     "size": 27048350,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 11034759,
+   "username": "user175"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Daft Punk - Random Access Memories (24-96)\\08.-Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135366109,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2868799,
+   "username": "user176"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43556441,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\HOME\\The Atlantic Tapes\\18 - Daft Punk - Get Lucky Remix.flac",
+     "length": 105,
+     "sampleRate": 44100,
+     "size": 11651689,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6425619,
+   "username": "user177"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 266,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky (feat. Pharrell Williams).m4a",
+     "length": 369,
+     "size": 12450578,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 28,
+   "uploadSpeed": 5376851,
+   "username": "user178"
+  },
+  {
+   "fileCount": 4,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\HOME\\The Atlantic Tapes\\HOME_The Atlantic Tapes_18_Daft Punk - Get Lucky Remix.flac",
+     "length": 105,
+     "sampleRate": 44100,
+     "size": 11533930,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.en.lrc",
+     "size": 4661,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43573880,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Random Access Memories (2013)\\CD 01\\Daft Punk - Random Access Memories - 08 - Get Lucky.lrc",
+     "size": 4661,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3905730,
+   "username": "user179"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky (feat. Pharrell Williams & Nile Rodgers).flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135210445,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 5,
+   "uploadSpeed": 7248344,
+   "username": "user180"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk (2013) - Random Access Memories\\08. Daft Punk - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43654660,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2235283,
+   "username": "user181"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk - Random Access Memories (10th Anniversary Edition) (EAC 100% FLAC)\\Disc 1\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43461986,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 1365,
+   "uploadSpeed": 11432372,
+   "username": "user182"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - 2013 - Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135197424,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Daft Punk - 2013 - Random Access Memories\\Daft Punk - (2013) Random Access Memories - 08 - Get Lucky.lrc",
+     "size": 4672,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1280571,
+   "username": "user183"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Random Access Memory\\CD 01\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43705542,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1748042,
+   "username": "user184"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133539599,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "lrc",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.lrc",
+     "size": 4672,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2257416,
+   "username": "user185"
+  },
+  {
+   "fileCount": 6,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Daft Punk - Album - 2013 - Random Access Memories\\0202 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133511333,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Daft Punk - Album - 2022 - Essentials\\0102 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14839578,
+     "isLocked": false
+    },
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Daft Punk - Single - 2013 - Get Lucky Daft Punk remix\\0101 - Get Lucky Daft Punk remix.mp3",
+     "isVariableBitRate": false,
+     "length": 632,
+     "size": 25446918,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Daft Punk - Single - 2013 - Get Lucky Daft Punk remix\\discart.jpg",
+     "size": 110610,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\Daft Punk\\Daft Punk - Single - 2013 - Get Lucky Daft Punk remix\\folder.jpg",
+     "size": 134832,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\Get Lucky (2013)\\Daft Punk - Get Lucky - 01 - Get Lucky (radio edit).flac",
+     "length": 247,
+     "sampleRate": 88200,
+     "size": 90987195,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 871406,
+   "username": "user186"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\2013 - Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43959325,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 3063202,
+   "username": "user187"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 257,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky (feat. Pharrell Williams).m4a",
+     "length": 369,
+     "size": 12896448,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 2497785,
+   "username": "user188"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43710432,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 7975277,
+   "username": "user189"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitRate": 266,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\01 Get Lucky.mp3",
+     "length": 369,
+     "size": 12369796,
+     "isLocked": false
+    },
+    {
+     "bitRate": 264,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\14 Get Lucky.mp3",
+     "length": 248,
+     "size": 8235114,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 14,
+   "uploadSpeed": 1702156,
+   "username": "user190"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 96000,
+     "size": 135278359,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Various Artists\\Triple J Hottest 100 (2013)\\003 - Daft Punk feat. Pharrell Williams & Nile Rodgers - Get Lucky.flac",
+     "length": 248,
+     "sampleRate": 44100,
+     "size": 29566867,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 3,
+   "uploadSpeed": 1518871,
+   "username": "user191"
+  },
+  {
+   "fileCount": 6,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2013) Random Access Memories [12 Inch Vinyl - FLAC]\\Side 2\\C2. Get Lucky [6m09s] [24bit 88.2KHz 2ch].flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 124630759,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2013) Random Access Memories [CD - FLAC]\\Disc 1\\08. Get Lucky [6m10s] [24bit 88.2KHz 2ch].flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133361776,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Vitamin String Quartet\\(2016) Vitamin String Quartet Performs Daft Punk\u2019s Random Access Memori\u2026 [Digital Media - FLAC]\\08. Get Lucky [4m53s] [24bit 44.1KHz 2ch].flac",
+     "length": 293,
+     "sampleRate": 44100,
+     "size": 55349803,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2020) The Many Faces of Daft Punk [12 Inch Vinyl - FLAC]\\Side 1\\B4. Get Lucky (5prite remix) [Karen Souza] [7m15s] [24bit 192KHz 2ch].flac",
+     "length": 435,
+     "sampleRate": 192000,
+     "size": 327395053,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2013) NRJ Music Awards 15th Edition [CD - FLAC]\\Disc 1\\21. Get Lucky [Daft Punk feat. Pharrell Williams and Nile Rodgers] [4m08s] [16bit 44.1KHz 2ch].flac",
+     "length": 247,
+     "sampleRate": 44100,
+     "size": 30553177,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\(2013) Now That\u2019s What I Call Music! 85 [CD - FLAC]\\Disc 1\\01. Get Lucky [Daft Punk feat. Pharrell Williams] [4m09s] [16bit 44.1KHz 2ch].flac",
+     "length": 249,
+     "sampleRate": 44100,
+     "size": 30120144,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 12,
+   "uploadSpeed": 5508899,
+   "username": "user192"
+  },
+  {
+   "fileCount": 2,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\Daft Punk\\(2013) Random Access Memories\\Random Access Memories - 08 - Daft Punk - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 118593681,
+     "isLocked": false
+    },
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "flac",
+     "filename": "share\\HOME\\(2013) The Atlantic Tapes\\The Atlantic Tapes - 18 - HOME - Daft Punk - Get Lucky Remix.flac",
+     "length": 105,
+     "sampleRate": 44100,
+     "size": 11735314,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": false,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 2,
+   "uploadSpeed": 841029,
+   "username": "user193"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 24,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 88200,
+     "size": 133545426,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 7,
+   "uploadSpeed": 2052928,
+   "username": "user194"
+  },
+  {
+   "fileCount": 3,
+   "files": [
+    {
+     "bitRate": 196,
+     "code": 1,
+     "extension": "mp3",
+     "filename": "share\\Daft Punk\\Random Access Memories (2013)\\08 - Get Lucky.mp3",
+     "isVariableBitRate": true,
+     "length": 369,
+     "size": 9154854,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "jpg",
+     "filename": "share\\@eaDir\\08 - Get Lucky.mp3\\SYNOAUDIO_01APIC_03.jpg",
+     "size": 107672,
+     "isLocked": false
+    },
+    {
+     "code": 1,
+     "extension": "",
+     "filename": "share\\@eaDir\\08 - Get Lucky.mp3\\SYNOINDEX_MEDIA_INFO",
+     "size": 604,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 6626948,
+   "username": "user195"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\shared\\Daft Punk - Random Access Memories {Japan Release} (2013) [FLAC]\\1.08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43586375,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 28,
+   "uploadSpeed": 9018575,
+   "username": "user196"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\[2013] Random Access Memories\\08 - Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 44089343,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 29,
+   "uploadSpeed": 6173921,
+   "username": "user197"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitRate": 320,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Daft Punk\\Random Access Memories\\108 - Get Lucky.mp3",
+     "isVariableBitRate": false,
+     "length": 369,
+     "size": 14851747,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 0,
+   "uploadSpeed": 1498442,
+   "username": "user198"
+  },
+  {
+   "fileCount": 1,
+   "files": [
+    {
+     "bitDepth": 16,
+     "code": 1,
+     "extension": "",
+     "filename": "share\\Music\\Daft Punk - Random Access Memories\\08. Get Lucky.flac",
+     "length": 369,
+     "sampleRate": 44100,
+     "size": 43621545,
+     "isLocked": false
+    }
+   ],
+   "hasFreeUploadSlot": true,
+   "lockedFileCount": 0,
+   "lockedFiles": [],
+   "queueLength": 37,
+   "uploadSpeed": 125912,
+   "username": "user199"
+  }
+ ]
+}

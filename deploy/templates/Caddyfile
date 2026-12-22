@@ -1,0 +1,7 @@
+https://${PUBLIC_HOSTNAME} {
+    ${CADDY_BIND_LINE}
+    reverse_proxy ${PUBLISH_ADDR}:${PUBLISH_PORT} {
+        # MCP streams progress over SSE; don't buffer it.
+        flush_interval -1
+    }
+}

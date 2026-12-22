@@ -1,0 +1,17 @@
+# docker compose -f deploy/build/compose.yaml up -d
+services:
+  slskd-mcp:
+    image: ${IMAGE}
+    build: ../..
+    container_name: slskd-mcp
+    restart: unless-stopped
+    user: "${HOST_UID}:${HOST_GID}"
+    env_file: ${ENV_FILE}
+    environment:
+      SLSKD_URL: ${SLSKD_URL}
+    ports:
+      - "${PUBLISH_ADDR}:${PUBLISH_PORT}:8090"
+    volumes:
+      - ${MUSIC_DIR_HOST}:/music:ro
+      - ${DATA_DIR_HOST}:/data
+    mem_limit: 512m
